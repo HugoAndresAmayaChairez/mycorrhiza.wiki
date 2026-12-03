@@ -320,8 +320,4 @@
 
 #### Green Dye
 
-<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_branch.png" width="64" height="64" alt="Prickly Pear Segment" title="Prickly Pear Segment"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><sub>Green Dye</sub></td></tr></table></td></tr></table>
-
-#### Green Dye
-
 <table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_log.png" width="64" height="64" alt="Prickly Pear Log" title="Prickly Pear Log"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><sub>Green Dye</sub></td></tr></table></td></tr></table>

@@ -42,7 +42,7 @@ They need operator permission (level 2, like /give) or a world with cheats. `/my
 
 **`/mycorrhiza showcase`** takes: `all`, `trees`, `blocks`, `items`, `birds`, `stop`.
 
-**Species for `tree` and `forest`:** `oak`, `birch`, `spruce`, `pine`, `blue_stain_pine`, `acacia`, `cherry`, `dark_oak`, `red_poplar`, `orange_poplar`, `yellow_poplar`, `jungle`, `mangrove`, `cypress`, `willow`, `red_mushroom`, `brown_mushroom`, `azalea`, `cactus`, `barrel_cactus`, `nopal`, `sequoia`, `eucalyptus`, `rainbow_eucalyptus`, `mesquite`, `palo_verde`, `fever_tree`, `apple`, `cork_oak`, `purpleheart`, `guayacan`, `orange`, `lime`, `pale_oak`, `crimson_fungus`, `warped_fungus`, `giant_red_mushroom`, `giant_brown_mushroom`, `giant_indigo_milk_cap`, `giant_chanterelle`, `giant_caesars_mushroom`, `giant_shaggy_mane`, `palm`, `majagua`, `ebony`, `jacaranda`, `sumac`
+**Species for `tree` and `forest`:** `oak`, `birch`, `spruce`, `pine`, `blue_stain_pine`, `acacia`, `cherry`, `dark_oak`, `red_poplar`, `orange_poplar`, `yellow_poplar`, `jungle`, `mangrove`, `cypress`, `willow`, `red_mushroom`, `brown_mushroom`, `azalea`, `cactus`, `barrel_cactus`, `sequoia`, `eucalyptus`, `rainbow_eucalyptus`, `mesquite`, `palo_verde`, `fever_tree`, `apple`, `cork_oak`, `purpleheart`, `guayacan`, `orange`, `lime`, `pale_oak`, `crimson_fungus`, `warped_fungus`, `giant_red_mushroom`, `giant_brown_mushroom`, `giant_indigo_milk_cap`, `giant_chanterelle`, `giant_caesars_mushroom`, `giant_shaggy_mane`, `palm`, `majagua`, `ebony`, `jacaranda`, `sumac`
 
 
 *Every mechanic of this page is described in full in the [Spanish page](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/Comandos-y-muestra).*

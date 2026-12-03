@@ -67,7 +67,7 @@ The Spanish pages are the complete reference. The English pages summarize each t
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mycorrhiza-a-living-world)
 - [Modrinth](https://modrinth.com/mod/mycorrhiza)
 
-Current version: **0.1.0-beta**. What changed in each version: [Changelog](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/EN-Changelog).
+Current version: **0.1.1-beta**. What changed in each version: [Changelog](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/EN-Changelog).
 
 
 - [More of the mod](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/Mas-del-mod) (in Spanish): what has no page of its own yet.

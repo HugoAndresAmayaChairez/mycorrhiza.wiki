@@ -18,7 +18,7 @@ Una planta puede tener insectos o no: lo dice su estado `infested`. Quién vive 
 
 **Dónde la encuentras:** una parte de cada planta nace con insectos cuando el mundo la genera (ver la tabla de más abajo); las que pones tú, no
 
-**Bloques:** Tronco caído (36 especies), Acebo, Amapola azul, Ballico, Bambú enano, Botoncillo, Cardo marino, Carpobroto, Cola de zorra, Croto, Drácena, Enebro, Gobernadora, Helecho avestruz, Helecho de manglar, Helecho águila, Hortensia, Junco, Lavanda, Lino de Nueva Zelanda, Lirio amarillo, Lirio de río, Lirio del Monte Cook, Lobelia gigante, Lúzula, Malvavisco de pantano, Naupaka, Ocotillo, Palma de abanico, Palmito, Pasto con trébol, Pasto de las pampas, Pasto mediano, Pasto navajita, Pasto varilla, Pata de gallo, Pingüica, Platanar, Platanillo, Popotillo azul, Protea, Salicaria, Saúco, Spinifex, Tamarisco, Tojo, Uva de playa, Yareta, Zacate colorado.
+**Bloques:** Tronco caído (35 especies), Acebo, Amapola azul, Ballico, Bambú enano, Botoncillo, Cardo marino, Carpobroto, Cola de zorra, Croto, Drácena, Enebro, Gobernadora, Helecho avestruz, Helecho de manglar, Helecho águila, Hortensia, Junco, Lavanda, Lino de Nueva Zelanda, Lirio amarillo, Lirio de río, Lirio del Monte Cook, Lobelia gigante, Lúzula, Malvavisco de pantano, Naupaka, Ocotillo, Palma de abanico, Palmito, Pasto con trébol, Pasto de las pampas, Pasto mediano, Pasto navajita, Pasto varilla, Pata de gallo, Pingüica, Platanar, Platanillo, Popotillo azul, Protea, Salicaria, Saúco, Spinifex, Tamarisco, Tojo, Uva de playa, Yareta, Zacate colorado.
 
 <details><summary>Los números (para los curiosos)</summary>
 

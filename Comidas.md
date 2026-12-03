@@ -23,10 +23,11 @@ Todo lo que se come y se bebe en Mycorrhiza, con lo que llena, lo que hace y qu�
 | Limón | Lime | 2 | 0.1 | 0.4 | — | forrajeo (Limones caídos, Hojas de limonero) | poco común — de las hojas del limonero: 2 biomas, 1 mancha por chunk |
 | Pingüicas | Manzanita Berries | 2 | 0.1 | 0.4 | — | forrajeo (Pingüica) | común — 8 biomas, 2 manchas por chunk |
 | Rebanada de melón | Melon Slice | 2 | 0.3 | 1.2 | — | forrajeo (de cortar un melón con espada o hacha) | rara — de cortar un melón con espada o hacha: 2 biomas, una mancha cada 36 chunks |
+| Penca de nopal | Prickly Pear Pad | 2 | 0.3 | 1.2 | — | forrajeo (Penca de nopal) | poco común — de las pencas del nopal: 2 biomas, 1 mancha por chunk |
 | Naranja | Orange | 4 | 0.3 | 2.4 | — | forrajeo (Naranjas caídas, Hojas de naranjo) | poco común — de las hojas en flor del naranjo: 2 biomas, 1 mancha por chunk |
 | Seta | Oyster Mushroom | 1 | 0.3 | 0.6 | — | forrajeo (Seta) | poco común — al pie de álamo rojo, álamo naranja, álamo amarillo, sauce llorón, abedul, donde estén (adornos de los árboles) |
 | Pambazo | Porcini | 2 | 0.3 | 1.2 | — | forrajeo (Pambazo) | poco común — al pie de pino, abeto, roble, roble oscuro, en 7 biomas (adornos de los árboles) |
-| Tuna | Prickly Pear | 3 | 0.3 | 1.8 | — | forrajeo (Penca de nopal) | poco común — de la penca del nopal en flor: 2 biomas, 1 mancha por chunk |
+| Tuna | Prickly Pear | 3 | 0.3 | 1.8 | — | forrajeo (Tunas) | poco común — de la penca del nopal en flor: 2 biomas, 1 mancha por chunk |
 | Bolita | Puffball | 1 | 0.3 | 0.6 | — | forrajeo (Bolita) | común — 8 biomas, una mancha cada 3 chunks |
 | Trozos de calabaza | Pumpkin Pieces | 1 | 0.3 | 0.6 | — | forrajeo (de cortar una calabaza con espada o hacha) | rara — de cortar una calabaza con espada o hacha: 2 biomas, una mancha cada 48 chunks |
 | Codorniz cruda | Raw Quail | 2 | 0.3 | 1.2 | a veces da hambre (30 %, 30 s), como el pollo crudo | forrajeo (`quail`) | — |

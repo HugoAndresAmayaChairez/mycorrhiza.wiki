@@ -67,7 +67,7 @@ Esta wiki es para jugar: dice qué hay, dónde encontrarlo y qué puedes hacer c
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mycorrhiza-a-living-world)
 - [Modrinth](https://modrinth.com/mod/mycorrhiza)
 
-Versión actual: **0.1.0-beta**. Lo que cambió en cada versión: [Novedades](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/Novedades).
+Versión actual: **0.1.1-beta**. Lo que cambió en cada versión: [Novedades](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/Novedades).
 
 
 - [Más del mod](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/Mas-del-mod): lo que todavía no tiene página propia.
@@ -77,12 +77,12 @@ Versión actual: **0.1.0-beta**. Lo que cambió en cada versión: [Novedades](ht
 
 | Qué | Cuántos |
 |---|---|
-| Bloques | 1540 |
-| Objetos del mod | 1301 |
-| Especies de árbol | 47 |
+| Bloques | 1529 |
+| Objetos del mod | 1299 |
+| Especies de árbol | 46 |
 | Maderas | 36 |
 | Sonidos | 771 |
-| Recetas | 968 |
+| Recetas | 967 |
 | Animales | 30, con 147 especies, y la hormiga arriera |
 
 

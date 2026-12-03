@@ -2,7 +2,7 @@
 
 *[Leer en español](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/Arboles-y-tala)*
 
-Every tree in the world is a Mycorrhiza tree: the mod rewrites vanilla's trees and adds its own species (47 in all, including the pale oak, the Nether fungi, sequoia, bald cypress, weeping willow, eucalyptus, cork oak, mesquite, palm and fruit trees).
+Every tree in the world is a Mycorrhiza tree: the mod rewrites vanilla's trees and adds its own species (46 in all, including the pale oak, the Nether fungi, sequoia, bald cypress, weeping willow, eucalyptus, cork oak, mesquite, palm and fruit trees).
 
 - **Shape.** A tree is a trunk, long main limbs, side branches, twigs and leaves at the tips. No two are alike; they lean toward open space, grow tall and narrow in a forest and low and wide alone.
 - **Growth.** Plant the seed (acorn, cone, pod...) and it lies on the soil, as the item looks, until it germinates into a sapling, drawn for its species; the sapling grows into a young tree, then adult and, for many species, giant or ancient. Right-click a sapling with a shovel to lift it out whole and plant it somewhere else (broken, it gives back only its seed). Bone meal speeds sprouts, trunk bases and stumps. Trees also catch up on growth while you are away, but a world tree never changes in front of you.
@@ -36,7 +36,6 @@ Every tree in the world is a Mycorrhiza tree: the mod rewrites vanilla's trees a
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/azalea_seeds.png" width="32" height="32" alt=""> | Azalea | Azalea Seeds |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cactus_seeds.png" width="32" height="32" alt=""> | Cactus | Cactus Seeds |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/barrel_cactus_seeds.png" width="32" height="32" alt=""> | Barrel Cactus | Barrel Cactus Seeds |
-| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_pad.png" width="32" height="32" alt=""> | Prickly Pear Cactus | Prickly Pear Pad |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sequoia_cone.png" width="32" height="32" alt=""> | Giant Sequoia | Sequoia Cone |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/eucalyptus_capsule.png" width="32" height="32" alt=""> | Eucalyptus | Eucalyptus Capsule |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/rainbow_eucalyptus_capsule.png" width="32" height="32" alt=""> | Rainbow Eucalyptus | Rainbow Eucalyptus Capsule |

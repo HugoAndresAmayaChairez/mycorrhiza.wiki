@@ -23,6 +23,7 @@ Everything you can eat or drink in Mycorrhiza: how much it fills, what it does a
 | Lime | Limón | 2 | 0.1 | 0.4 | — | forage | uncommon — from lime tree leaves: 2 biomes, 1 patches per chunk |
 | Manzanita Berries | Pingüicas | 2 | 0.1 | 0.4 | — | forage | common — 8 biomes, 2 patches per chunk |
 | Melon Slice | Rebanada de melón | 2 | 0.3 | 1.2 | — | forage | rare — cutting a melon with a sword or an axe: 2 biomes, a patch every 36 chunks |
+| Prickly Pear Pad | Penca de nopal | 2 | 0.3 | 1.2 | — | forage | uncommon — from prickly pear pads: 2 biomes, 1 patches per chunk |
 | Orange | Naranja | 4 | 0.3 | 2.4 | — | forage | uncommon — from the flowering leaves of orange trees: 2 biomes, 1 patches per chunk |
 | Oyster Mushroom | Seta | 1 | 0.3 | 0.6 | — | forage | uncommon — at the foot of red poplar, orange poplar, yellow poplar, weeping willow, birch, wherever they grow |
 | Porcini | Pambazo | 2 | 0.3 | 1.2 | — | forage | uncommon — at the foot of pine, spruce, oak, dark oak, in 7 biomes |

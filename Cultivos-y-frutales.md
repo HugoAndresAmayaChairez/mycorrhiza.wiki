@@ -4,7 +4,7 @@
 
 Siete cultivos nuevos, cada uno con su forma silvestre en los biomas de su tierra de origen; la sandía, el melón y la calabaza de verdad, en su guía que se extiende por el suelo y florece amarilla, cada fruto de su tamaño; frutales que dan fruta en las hojas; la palmera con sus cocos; el nopal con sus tunas; el tule que hace mata, y la caña de azúcar dibujada como mata.
 
-**En esta página:** [Siete cultivos, silvestres y de campo](#siete-cultivos-silvestres-y-de-campo) · [Sandía, melón y calabaza: la guía que se extiende, sus flores amarillas y su fruto de verdad](#sandía-melón-y-calabaza-la-guía-que-se-extiende-sus-flores-amarillas-y-su-fruto-de-verdad) · [Frutales: manzanas, naranjas y limones en las hojas de afuera](#frutales-manzanas-naranjas-y-limones-en-las-hojas-de-afuera) · [Cocos en la palmera](#cocos-en-la-palmera) · [El nopal: pencas, flores y tunas](#el-nopal-pencas-flores-y-tunas) · [El tule madura y hace una mata de cinco](#el-tule-madura-y-hace-una-mata-de-cinco) · [La caña de azúcar como mata](#la-caña-de-azúcar-como-mata)
+**En esta página:** [Siete cultivos, silvestres y de campo](#siete-cultivos-silvestres-y-de-campo) · [Sandía, melón y calabaza: la guía que se extiende, sus flores amarillas y su fruto de verdad](#sandía-melón-y-calabaza-la-guía-que-se-extiende-sus-flores-amarillas-y-su-fruto-de-verdad) · [Frutales: manzanas, naranjas y limones en las hojas de afuera](#frutales-manzanas-naranjas-y-limones-en-las-hojas-de-afuera) · [Cocos en la palmera](#cocos-en-la-palmera) · [El nopal: penca por penca](#el-nopal-penca-por-penca) · [El tule madura y hace una mata de cinco](#el-tule-madura-y-hace-una-mata-de-cinco) · [La caña de azúcar como mata](#la-caña-de-azúcar-como-mata)
 
 ## Siete cultivos, silvestres y de campo
 
@@ -68,13 +68,34 @@ La palmera lleva racimos de cocos colgados del tronco, bajo las pencas, uno en c
 
 </details>
 
-## El nopal: pencas, flores y tunas
+## El nopal: penca por penca
 
-El nopal está hecho de pencas, cada una nacida del borde de otra; si rompes una se caen las que cargaba. Una penca de la punta con cielo abierto florece y las flores se vuelven tunas: con la mano vacía las cosechas y vuelve a florecer. Las pencas viejas de abajo se vuelven madera. La penca también es la semilla del nopal.
+El nopal ya no es un árbol del mod: cada penca es un bloque y cada penca nueva brota del borde de otra; después nada se mueve. La Penca de nopal se planta en tierra o arena: queda de canto, un poco enterrada, mirando hacia ti, y es la primera penca. En la temporada de crecer y con luz, una penca madura y verde, con 1 tic de cada 12 (más seguido en tierra arenosa, pedregosa o gruesa; menos en turba, lodo, arcilla o musgo), saca una penca tierna (el nopalito): encima, derecha (6 de cada 10 mirando igual, las otras giradas un cuarto), o, si ella es derecha, de uno de los hombros de su borde, en su mismo plano, inclinada 45° hacia afuera. La tierna madura con 1 tic de cada 4. Cada penca termina con el centro de su borde de arriba en la línea media de su bloque (a 13 o a 21 píxeles), y las inclinadas salen del borde de la penca de junto: ninguna flota. A lo más 4 pencas en línea desde el suelo y 2 bloques a cada lado de la primera. Cuando brota una, las de su línea dos pisos o más abajo se hacen leñosas, y con la línea llena la primera se vuelve tronco. Las pencas maduras y verdes (no la primera) florecen y dan tunas en un bloquecito sobre su borde, por la tabla del rebrote, como los frutales: con la mano vacía se cosechan 1 o 2 tunas; el colibrí que visita las flores las vuelve tunas. Si rompes una penca, las que carga caen con ella. La penca en la mano se pega en el lugar libre más cercano del borde de otra (cercas vivas, sin los topes del crecimiento) y cruda se come (2 de hambre). Rota: tierna o madura viva, 1 penca (y 1 cochinilla si está afelpada); leñosa, 1 o 2 palos; tronco, 1 Tronco de nopal; muerta, de 0 a 2 palos. El mundo pone los suyos con la misma regla, de 2 a 4 pisos. Se quitaron el Segmento de nopal, el Nopalito y la semilla, y los bloques de árbol del nopal.
 
-**Dónde la encuentras:** en desiertos y badlands, como árbol
+**Qué puedes hacer:**
 
-**Objetos:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_pad.png" width="32" height="32" alt="Penca de nopal" title="Penca de nopal"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/prickly_pear.png" width="32" height="32" alt="Tuna" title="Tuna">
+- **penca de nopal**: en tierra o arena la planta de canto; en una penca, la pega en el lugar libre más cercano de su borde; en el aire, se come
+- **mano vacía**: en las tunas, cosecha 1 o 2; en una penca afelpada, raspa la cochinilla
+
+**Dónde la encuentras:** en el desierto sonorense y el monte espinoso, donde la gente del mundo pedía un nopal (de 2 a 4 pisos)
+
+**Objetos:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_pad.png" width="32" height="32" alt="Penca de nopal" title="Penca de nopal"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_log.png" width="32" height="32" alt="Tronco de nopal" title="Tronco de nopal"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/prickly_pear.png" width="32" height="32" alt="Tuna" title="Tuna">
+
+<details><summary>Los números (para los curiosos)</summary>
+
+- Cuántas pencas en línea desde el suelo, a lo más (la altura del nopal). — **4**
+- Cuántos bloques a cada lado de la primera penca puede llegar una penca. — **2**
+- Una de cada tantas veces que le toca, una penca madura y verde saca otra (por el ritmo de su suelo). — **12**
+- Una de cada tantas veces que le toca, la penca tierna madura. — **4**
+- La luz con la que crece. — **9**
+- De las pencas que salen encima, cuántas miran igual que la de abajo. — **0.6**
+- Lo que llena la penca cruda. — **2**
+- Capas de nieve del invierno que lo matan al aire libre. — **2**
+- Cuánto se inclinan las pencas de lado (grados). — **45.0**
+- La etapa de la tabla del rebrote en flor. — **1**
+- La etapa de la tabla del rebrote con tunas. — **2**
+
+</details>
 
 ## El tule madura y hace una mata de cinco
 

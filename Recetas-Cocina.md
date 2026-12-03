@@ -320,8 +320,4 @@
 
 #### Tinte verde
 
-<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_branch.png" width="64" height="64" alt="Segmento de nopal" title="Segmento de nopal"></td></tr></table></td><td align="center" width="150">→<br><sub>Horno, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><sub>Tinte verde</sub></td></tr></table></td></tr></table>
-
-#### Tinte verde
-
 <table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_log.png" width="64" height="64" alt="Tronco de nopal" title="Tronco de nopal"></td></tr></table></td><td align="center" width="150">→<br><sub>Horno, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><sub>Tinte verde</sub></td></tr></table></td></tr></table>

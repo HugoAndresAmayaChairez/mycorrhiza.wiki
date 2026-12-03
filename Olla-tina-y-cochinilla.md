@@ -94,7 +94,7 @@ Los animales que daban cuero al morir (vaca, champiñaca, caballo, burro, mula, 
 
 ## La cochinilla del nopal
 
-Algunas pencas de los nopales del mundo traen cochinilla: una pelusa blanca. Con la mano vacía raspas una cochinilla; con tijeras, una o dos. Queda un poco en la penca y vuelve a llenarse sola, con luz, hasta un tope. Frotando una cochinilla en una penca limpia empiezas una colonia. Da tinte rojo: uno en la mesa, dos molida en el mortero. No pasa sola de una penca a otra.
+Algunas pencas de los nopales del mundo traen cochinilla: una pelusa blanca. Con la mano vacía raspas una cochinilla; con tijeras, una o dos. Queda un poco en la penca y vuelve a llenarse sola, con luz, hasta un tope. Frotando una cochinilla en una penca madura y limpia empiezas una colonia (la tierna, la leñosa y la muerta no la llevan). Da tinte rojo: uno en la mesa, dos molida en el mortero. No pasa sola de una penca a otra.
 
 **Qué puedes hacer:**
 

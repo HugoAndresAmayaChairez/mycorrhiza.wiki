@@ -58,7 +58,6 @@
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/ebony_branch.png" width="32" height="32" alt=""> | Ebony Branch |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/barrel_cactus_branch.png" width="32" height="32" alt=""> | Barrel Cactus Segment |
 |  | Cactus Segment |
-| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_branch.png" width="32" height="32" alt=""> | Prickly Pear Segment |
 |  | Brown Mushroom Stem |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/giant_brown_mushroom_branch.png" width="32" height="32" alt=""> | Giant Brown Mushroom Stem |
 |  | Red Mushroom Stem |

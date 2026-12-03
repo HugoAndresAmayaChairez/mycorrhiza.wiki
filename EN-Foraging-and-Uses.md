@@ -20,6 +20,7 @@ A lot of the ground can be picked up by hand, and almost every plant is good for
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/orange.png" width="32" height="32" alt="Orange" title="Orange"> | Orange |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/lime.png" width="32" height="32" alt="Lime" title="Lime"> | Lime |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/coconut_flesh.png" width="32" height="32" alt="Coconut Flesh" title="Coconut Flesh"> | Coconut Flesh |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_pad.png" width="32" height="32" alt="Prickly Pear Pad" title="Prickly Pear Pad"> | Prickly Pear Pad |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/prickly_pear.png" width="32" height="32" alt="Prickly Pear" title="Prickly Pear"> | Prickly Pear |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/roasted_nopal.png" width="32" height="32" alt="Roasted Prickly Pear Pad" title="Roasted Prickly Pear Pad"> | Roasted Prickly Pear Pad |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/fiddleheads.png" width="32" height="32" alt="Fiddleheads" title="Fiddleheads"> | Fiddleheads |

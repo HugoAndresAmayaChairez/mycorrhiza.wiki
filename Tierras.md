@@ -196,7 +196,6 @@ En la tierra que le gusta crece más rápido y llega más fácil a gigante; en l
 | Palmera | arena, tierra arenosa, arena negra | tierra arcillosa, turba, lodo, tierra helada |
 | Saguaro | tierra arenosa, arena roja | — |
 | Biznaga | tierra arenosa, arena negra | — |
-| Nopal | tierra pedregosa, tierra arenosa, tierra infértil | turba, lodo, tierra arcillosa, suelo musgoso |
 | Champiñón rojo | micelio, podsol, pinocha | tierra arenosa, tierra pedregosa |
 | Champiñón marrón | micelio, mantillo, suelo musgoso | tierra arenosa, tierra pedregosa |
 | Matamoscas gigante | micelio, podsol, mantillo | tierra arenosa, tierra pedregosa |

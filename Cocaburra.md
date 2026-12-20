@@ -20,7 +20,7 @@ Dos cocaburras con una sola forma (pura cabeza, un pico enorme oscuro arriba y c
 
 ## Las especies
 
-2 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+2 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -55,4 +55,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Cocaburra muere
 - Pichón de cocaburra pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/kookaburra_spawn_egg.png" width="32" height="32" alt="Huevo generador de cocaburra" title="Huevo generador de cocaburra"> Huevo generador de cocaburra (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/kookaburra_laughing_spawn_egg.png" width="32" height="32" alt="Huevo generador de cocaburra común" title="Huevo generador de cocaburra común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/kookaburra_blue_winged_spawn_egg.png" width="32" height="32" alt="Huevo generador de cocaburra de alas azules" title="Huevo generador de cocaburra de alas azules"> (pestaña «Mycorrhiza: Animales» del creativo).

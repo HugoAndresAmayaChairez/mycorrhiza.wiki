@@ -64,7 +64,7 @@ Cuatro gorriones: el gorrión común, que vive en las aldeas (llega solo: la pri
 
 ## Las especies
 
-4 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+4 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -137,4 +137,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Gorrión muere
 - Pichón de gorrión pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sparrow_spawn_egg.png" width="32" height="32" alt="Huevo generador de gorrión" title="Huevo generador de gorrión"> Huevo generador de gorrión (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sparrow_house_spawn_egg.png" width="32" height="32" alt="Huevo generador de gorrión común" title="Huevo generador de gorrión común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sparrow_rufous_collared_spawn_egg.png" width="32" height="32" alt="Huevo generador de chingolo" title="Huevo generador de chingolo"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sparrow_cape_spawn_egg.png" width="32" height="32" alt="Huevo generador de gorrión del Cabo" title="Huevo generador de gorrión del Cabo"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sparrow_tree_spawn_egg.png" width="32" height="32" alt="Huevo generador de gorrión molinero" title="Huevo generador de gorrión molinero"> (pestaña «Mycorrhiza: Animales» del creativo).

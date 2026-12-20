@@ -65,7 +65,7 @@ Every tree in the world is a Mycorrhiza tree: the mod rewrites vanilla's trees a
 
 ## Related recipes
 
-- [Recipes: everything else](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/EN-Recipes-Other): 9 recipes of this page
+- [Recipes: everything else](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/EN-Recipes-Other): 10 recipes of this page
 - [Recipes: furnace, smoker and campfire](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/EN-Recipes-Cooking): 3 recipes of this page
 - [Recipes: woods](https://github.com/HugoAndresAmayaChairez/mycorrhiza/wiki/EN-Recipes-Woods): 5 recipes of this page
 

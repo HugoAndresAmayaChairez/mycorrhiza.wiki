@@ -12,16 +12,20 @@ Todo lo que se come y se bebe en Mycorrhiza, con lo que llena, lo que hace y qu�
 | Zarzamoras | Blackberries | 2 | 0.1 | 0.4 | — | forrajeo (Zarza de zarzamoras) | poco común — 7 biomas, una mancha cada 3 chunks |
 | Arándanos | Blueberries | 1 | 0.3 | 0.6 | se come rápido, como el alga seca | forrajeo (Mata de arándanos) | común — 15 biomas, una mancha cada 5 chunks |
 | Yemita | Caesar's Mushroom | 3 | 0.3 | 1.8 | — | forrajeo (Bloque de yemita, Sombrero de yemita gigante) | poco común — al pie de roble, roble oscuro, alcornoque, en 4 biomas (adornos de los árboles) |
-| Rebozuelo | Chanterelle | 1 | 0.3 | 0.6 | — | forrajeo (Bloque de rebozuelo, Sombrero de rebozuelo gigante) | poco común — al pie de roble, abedul, roble oscuro, álamo rojo, álamo naranja, álamo amarillo, en 5 biomas (adornos de los árboles) |
+| Alcaparras | Capers | 2 | 0.1 | 0.4 | — | forrajeo (Alcaparro) | común — 15 biomas, 10 manchas por chunk |
+| Duraznillo | Chanterelle | 1 | 0.3 | 0.6 | — | forrajeo (Bloque de duraznillo, Sombrero de duraznillo gigante) | poco común — al pie de roble, abedul, roble oscuro, álamo rojo, álamo naranja, álamo amarillo, en 5 biomas (adornos de los árboles) |
 | Pulpa de coco | Coconut Flesh | 4 | 0.3 | 2.4 | — | forrajeo (del coco abierto) | poco común — del coco abierto, de las palmas: 1 bioma, 1 mancha por chunk |
+| Cangrejo | Crab | 2 | 0.1 | 0.4 | — | forrajeo (captura en el agua o en la orilla) | — |
+| Cangrejo de río | Crayfish | 1 | 0.1 | 0.2 | — | forrajeo (captura en el agua o en la orilla) | — |
 | Grosellas | Currants | 2 | 0.1 | 0.4 | — | forrajeo (Grosellero) | poco común — 8 biomas, una mancha cada 5 chunks |
 | Brotes de helecho | Fiddleheads | 1 | 0.3 | 0.6 | a veces da hambre (30 %, 30 s), como el pollo crudo | forrajeo (Helecho avestruz) | común — 13 biomas, 32 manchas por chunk |
 | Salicornia | Glasswort | 2 | 0.3 | 1.2 | — | forrajeo (Salicornia) | común — 3 biomas, 10 manchas por chunk |
 | Larva | Grub | 1 | 0.3 | 0.6 | — | forrajeo (del granero de bellotas y del carpintero) | rara — del granero de bellotas y del carpintero |
-| Lactario índigo | Indigo Milk Cap | 1 | 0.3 | 0.6 | — | forrajeo (Sombrero de lactario índigo gigante, Bloque de lactario índigo) | poco común — al pie de pino, roble, en 6 biomas (adornos de los árboles) |
-| Coprino melenudo | Shaggy Mane | 1 | 0.3 | 0.6 | — | forrajeo (Sombrero de coprino melenudo gigante, Bloque de coprino melenudo) | rara — al pie de sauce llorón, ciprés calvo, en 2 biomas (adornos de los árboles) |
+| Hongo azul | Indigo Milk Cap | 1 | 0.3 | 0.6 | — | forrajeo (Sombrero de hongo azul gigante, Bloque de hongo azul) | poco común — al pie de pino, roble, en 6 biomas (adornos de los árboles) |
+| Barbuda | Shaggy Mane | 1 | 0.3 | 0.6 | — | forrajeo (Sombrero de barbuda gigante, Bloque de barbuda) | rara — al pie de sauce llorón, ciprés calvo, en 2 biomas (adornos de los árboles) |
 | Limón | Lime | 2 | 0.1 | 0.4 | — | forrajeo (Limones caídos, Hojas de limonero) | poco común — de las hojas del limonero: 2 biomas, 1 mancha por chunk |
 | Pingüicas | Manzanita Berries | 2 | 0.1 | 0.4 | — | forrajeo (Pingüica) | común — 8 biomas, 2 manchas por chunk |
+| Pececillo | Minnow | 1 | 0.1 | 0.2 | — | forrajeo (captura en el agua o en la orilla) | — |
 | Rebanada de melón | Melon Slice | 2 | 0.3 | 1.2 | — | forrajeo (de cortar un melón con espada o hacha) | rara — de cortar un melón con espada o hacha: 2 biomas, una mancha cada 36 chunks |
 | Penca de nopal | Prickly Pear Pad | 2 | 0.3 | 1.2 | — | forrajeo (Penca de nopal) | poco común — de las pencas del nopal: 2 biomas, 1 mancha por chunk |
 | Naranja | Orange | 4 | 0.3 | 2.4 | — | forrajeo (Naranjas caídas, Hojas de naranjo) | poco común — de las hojas en flor del naranjo: 2 biomas, 1 mancha por chunk |
@@ -48,17 +52,58 @@ Todo lo que se come y se bebe en Mycorrhiza, con lo que llena, lo que hace y qu�
 | Quinoa | Quinoa | 2 | 0.3 | 1.2 | — | cultivo (Cultivo de quinoa, Quinoa silvestre) | rara — 2 biomas, una mancha cada 10 chunks |
 | Taro | Taro | 1 | 0.3 | 0.6 | — | cultivo (Cultivo de taro, Taro silvestre) | rara — 5 biomas, una mancha cada 10 chunks |
 
+## Despiece, crudo y cocinado
+
+| Comida | En inglés | Hambre | Saturación (×) | Saturación (puntos) | Efectos | Cómo se consigue | Qué tan común |
+|---|---|---|---|---|---|---|---|
+| Paleta de res cruda | Raw Beef Shoulder | 2 | 0.3 | 1.2 | — | despiece | — |
+| Costillas de res crudas | Raw Beef Ribs | 2 | 0.3 | 1.2 | — | despiece | — |
+| Pierna de res cruda | Raw Beef Leg | 2 | 0.3 | 1.2 | — | despiece | — |
+| Muslo de pollo crudo | Raw Drumstick | 1 | 0.3 | 0.6 | a veces da hambre (30 %, 30 s), como el pollo crudo | despiece | — |
+| Paleta de res asada | Roast Beef Shoulder | 3 | 0.8 | 4.8 | — | cocinado (horno, fogata, ahumador) | — |
+| Costillas de res asadas | Cooked Beef Ribs | 5 | 0.8 | 8.0 | — | cocinado (horno, fogata, ahumador) | — |
+| Pierna de res asada | Roast Beef Leg | 4 | 0.8 | 6.4 | — | cocinado (horno, fogata, ahumador) | — |
+| Muslo de pollo asado | Cooked Drumstick | 2 | 0.6 | 2.4 | — | cocinado (horno, fogata, ahumador) | — |
+| Pato asado | Roast Duck | 6 | 0.6 | 7.2 | — | cocinado (horno, fogata, ahumador) | — |
+| Pierna de cabra asada | Roast Goat Leg | 3 | 0.8 | 4.8 | — | cocinado (horno, fogata, ahumador) | — |
+| Costillas de cabra asadas | Cooked Goat Ribs | 4 | 0.8 | 6.4 | — | cocinado (horno, fogata, ahumador) | — |
+| Pierna de cordero asada | Roast Leg of Mutton | 3 | 0.8 | 4.8 | — | cocinado (horno, fogata, ahumador) | — |
+| Paleta de cordero asada | Roast Mutton Shoulder | 2 | 0.8 | 3.2 | — | cocinado (horno, fogata, ahumador) | — |
+| Tlacuache asado | Roast Opossum | 5 | 0.6 | 6.0 | — | cocinado (horno, fogata, ahumador) | — |
+| Pichón asado | Roast Pigeon | 5 | 0.6 | 6.0 | — | cocinado (horno, fogata, ahumador) | — |
+| Panceta de cerdo asada | Roast Pork Belly | 4 | 0.8 | 6.4 | — | cocinado (horno, fogata, ahumador) | — |
+| Pierna de cerdo asada | Roast Pork Leg | 4 | 0.8 | 6.4 | — | cocinado (horno, fogata, ahumador) | — |
+| Paleta de cerdo asada | Roast Pork Shoulder | 3 | 0.8 | 4.8 | — | cocinado (horno, fogata, ahumador) | — |
+| Carne de serpiente asada | Cooked Snake Meat | 4 | 0.6 | 4.8 | — | cocinado (horno, fogata, ahumador) | — |
+| Ardilla asada | Roast Squirrel | 4 | 0.6 | 4.8 | — | cocinado (horno, fogata, ahumador) | — |
+| Pierna de cabra cruda | Raw Goat Leg | 2 | 0.3 | 1.2 | — | despiece | — |
+| Costillas de cabra crudas | Raw Goat Ribs | 2 | 0.3 | 1.2 | — | despiece | — |
+| Pierna de cordero cruda | Raw Leg of Mutton | 2 | 0.3 | 1.2 | — | despiece | — |
+| Paleta de cordero cruda | Raw Mutton Shoulder | 1 | 0.3 | 0.6 | — | despiece | — |
+| Panceta de cerdo cruda | Raw Pork Belly | 2 | 0.3 | 1.2 | — | despiece | — |
+| Pierna de cerdo cruda | Raw Pork Leg | 2 | 0.3 | 1.2 | — | despiece | — |
+| Paleta de cerdo cruda | Raw Pork Shoulder | 2 | 0.3 | 1.2 | — | despiece | — |
+| Pato crudo | Raw Duck | 2 | 0.3 | 1.2 | a veces da hambre (30 %, 30 s), como el pollo crudo | despiece | — |
+| Tlacuache crudo | Raw Opossum | 2 | 0.3 | 1.2 | — | despiece | — |
+| Pichón crudo | Raw Pigeon | 2 | 0.3 | 1.2 | a veces da hambre (30 %, 30 s), como el pollo crudo | despiece | — |
+| Ardilla cruda | Raw Squirrel | 1 | 0.3 | 0.6 | — | despiece | — |
+| Carne de serpiente cruda | Raw Snake Meat | 1 | 0.3 | 0.6 | a veces da hambre (30 %, 30 s), como el pollo crudo | despiece | — |
+
 ## Cocinado en horno, ahumador o fogata
 
 | Comida | En inglés | Hambre | Saturación (×) | Saturación (puntos) | Efectos | Cómo se consigue | Qué tan común |
 |---|---|---|---|---|---|---|---|
 | Taro asado | Baked Taro | 5 | 0.6 | 6.0 | — | cocinado (fogata, horno, ahumador) | rara — como lo que lleva: Taro |
+| Cangrejo cocido | Cooked Crab | 4 | 0.6 | 4.8 | — | cocinado (fogata, horno, ahumador) | — |
+| Cangrejo de río cocido | Cooked Crayfish | 3 | 0.6 | 3.6 | — | cocinado (fogata, horno, ahumador) | — |
 | Brotes de helecho cocidos | Cooked Fiddleheads | 4 | 0.6 | 4.8 | — | cocinado (horno, fogata, ahumador) | común — como lo que lleva: Brotes de helecho |
 | Codorniz asada | Cooked Quail | 5 | 0.6 | 6.0 | — | cocinado (horno, fogata, ahumador) | — |
+| Caracol asado | Cooked Snail | 3 | 0.6 | 3.6 | — | cocinado (fogata, horno, ahumador) | — |
 | Huevo estrellado | Fried Egg | 4 | 0.6 | 4.8 | — | cocinado (fogata, horno) | poco común — de un huevo de los pájaros del mod (sus nidos) |
 | Pepitas | Pepitas | 2 | 0.6 | 2.4 | — | cocinado (fogata, horno, ahumador) | — |
+| Carne de insecto asada | Roasted Insect Meat | 2 | 0.3 | 1.2 | — | cocinado (fogata, horno, ahumador) | común — de asar la carne de insecto |
 | Elote asado | Roasted Maize Cob | 5 | 0.6 | 6.0 | — | cocinado (fogata, horno, ahumador) | rara — como lo que lleva: Mazorca de maíz |
-| Hongos asados | Roasted Mushrooms | 5 | 0.6 | 6.0 | — | cocinado (horno, fogata) | común — como lo que lleva: Pambazo o Rebozuelo o Lactario índigo o Yemita… |
+| Hongos asados | Roasted Mushrooms | 5 | 0.6 | 6.0 | — | cocinado (horno, fogata) | común — como lo que lleva: Pambazo o Duraznillo o Hongo azul o Yemita… |
 | Nopal asado | Roasted Prickly Pear Pad | 4 | 0.6 | 4.8 | — | cocinado (horno, fogata, ahumador) | poco común — como lo que lleva: Penca de nopal |
 | Calabaza asada | Roasted Pumpkin | 5 | 0.6 | 6.0 | — | cocinado (fogata, horno, ahumador) | rara — como lo que lleva: Trozos de calabaza |
 | Pan plano | Flatbread | 5 | 0.6 | 6.0 | — | cocinado (fogata, horno, ahumador) | común — como lo que lleva: Harina |
@@ -73,7 +118,7 @@ Todo lo que se come y se bebe en Mycorrhiza, con lo que llena, lo que hace y qu�
 | Pollo ahumado | Smoked Chicken | 5 | 1 | 10.0 | — | ahumado (Pollo crudo, en el ahumador) | común — como lo que lleva: Pollo crudo |
 | Bacalao ahumado | Smoked Cod | 4 | 1 | 8.0 | — | ahumado (Bacalao crudo, en el ahumador) | común — como lo que lleva: Bacalao crudo |
 | Huevo ahumado | Smoked Egg | 3 | 1 | 6.0 | — | ahumado (Huevo de carpintero bellotero o Huevo de pico picapinos o Huevo de picamaderos negro o Huevo de pito real…, en el ahumador) | poco común — de un huevo de los pájaros del mod (sus nidos) |
-| Hongos ahumados | Smoked Mushrooms | 4 | 1 | 8.0 | — | ahumado (Pambazo o Rebozuelo o Lactario índigo o Yemita…, en el ahumador) | común — como lo que lleva: Pambazo o Rebozuelo o Lactario índigo o Yemita… |
+| Hongos ahumados | Smoked Mushrooms | 4 | 1 | 8.0 | — | ahumado (Pambazo o Duraznillo o Hongo azul o Yemita…, en el ahumador) | común — como lo que lleva: Pambazo o Duraznillo o Hongo azul o Yemita… |
 | Cordero ahumado | Smoked Mutton | 5 | 1 | 10.0 | — | ahumado (Cordero crudo, en el ahumador) | común — como lo que lleva: Cordero crudo |
 | Cerdo ahumado | Smoked Porkchop | 7 | 1 | 14.0 | — | ahumado (Chuleta de cerdo cruda, en el ahumador) | común — como lo que lleva: Chuleta de cerdo cruda |
 | Conejo ahumado | Smoked Rabbit | 4 | 1 | 8.0 | — | ahumado (Conejo crudo, en el ahumador) | común — como lo que lleva: Conejo crudo |
@@ -95,15 +140,21 @@ Todo lo que se come y se bebe en Mycorrhiza, con lo que llena, lo que hace y qu�
 
 | Comida | En inglés | Hambre | Saturación (×) | Saturación (puntos) | Efectos | Cómo se consigue | Qué tan común |
 |---|---|---|---|---|---|---|---|
-| Jarabe de abedul | Birch Syrup | — | — | — | se bebe; Velocidad I, 15 s | olla de barro (frasco) | — |
+| Jarabe de abedul | Birch Syrup | 6 | 0.1 | 1.2 | se bebe; Velocidad I, 15 s | olla de barro (frasco) | — |
 | Té de trébol de agua | Bogbean Tea | — | — | — | se bebe; Prisa I, 30 s | olla de barro (frasco) | común — como lo que lleva: Trébol de agua |
+| Raíz de cardo confitada | Candied Eryngo | 3 | 0.5 | 3.0 | — | olla de barro (azúcar, salen dos) | común — como lo que lleva: Cardo marino |
 | Té de doradilla | Resurrection Plant Tea | — | — | — | se bebe; Absorción I, 30 s | olla de barro (frasco) | común — como lo que lleva: Doradilla |
 | Té de saúco | Elder Tea | — | — | — | se bebe; Regeneración I, 10 s | olla de barro (frasco) | común — como lo que lleva: Saúco |
 | Té de eucalipto | Eucalyptus Tea | — | — | — | se bebe; Respiración acuática I, 30 s | olla de barro (frasco) | — |
-| Té de cola de caballo | Horsetail Tea | — | — | — | se bebe; Absorción I, 30 s | olla de barro (frasco) | común — como lo que lleva: Cola de caballo |
+| Sopa verde | Green Soup | 6 | 0.6 | 7.2 | — | olla de barro (tazón) | común — como lo que lleva: Berro o Espinaca de agua o Lechuga de mar o Salicornia… |
+| Té de cola de caballo | Horsetail Tea | — | — | — | se bebe; Absorción I, 30 s | olla de barro (frasco) | común — como lo que lleva: Cola de caballo o Helecho lengua |
 | Té de lavanda | Lavender Tea | — | — | — | se bebe; Caída lenta I, 15 s | olla de barro (frasco) | común — como lo que lleva: Lavanda |
-| Té de culantrillo | Maidenhair Tea | — | — | — | se bebe; Respiración acuática I, 30 s | olla de barro (frasco) | común — como lo que lleva: Culantrillo |
-| Miel de palma | Palm Honey | — | — | — | se bebe; Velocidad I, 15 s | olla de barro (frasco) | — |
+| Té de culantrillo | Maidenhair Tea | — | — | — | se bebe; Respiración acuática I, 30 s | olla de barro (frasco) | común — como lo que lleva: Culantrillo o Culantrillo menor o Polipodio |
+| Caldo de hongos | Mushroom Broth | 6 | 0.6 | 7.2 | — | olla de barro (tazón) | común — como lo que lleva: Pambazo o Duraznillo o Hongo azul o Yemita… |
+| Miel de palma | Palm Honey | 6 | 0.1 | 1.2 | se bebe; Velocidad I, 15 s | olla de barro (frasco) | — |
+| Gachas | Porridge | 6 | 0.6 | 7.2 | — | olla de barro (tazón) | común — como lo que lleva: Harina o Arroz silvestre del norte o Quinoa |
+| Jalea de uva de playa | Seagrape Jelly | 6 | 0.6 | 7.2 | se bebe; quita el veneno, como la miel | olla de barro (frasco) | poco común — como lo que lleva: Racimo de uva de playa |
+| Sopa de algas | Seaweed Soup | 6 | 0.6 | 7.2 | — | olla de barro (tazón) | común — como lo que lleva: Sargazo o Kelp de boya |
 | Té de loto de nieve | Snow Lotus Tea | — | — | — | se bebe; Salto I, 20 s | olla de barro (frasco) | común — como lo que lleva: Loto de nieve |
 
 ## Bebidas
@@ -111,15 +162,8 @@ Todo lo que se come y se bebe en Mycorrhiza, con lo que llena, lo que hace y qu�
 | Comida | En inglés | Hambre | Saturación (×) | Saturación (puntos) | Efectos | Cómo se consigue | Qué tan común |
 |---|---|---|---|---|---|---|---|
 | Botella de aguamiel | Aguamiel Bottle | 3 | 0.2 | 1.2 | se bebe | forrajeo (con un frasco en un maguey raspado) | poco común — con un frasco en un maguey raspado: 5 biomas, una mancha cada 4 chunks |
-| Miel de monte | Melipona Honey | 5 | 0.3 | 3.0 | se bebe; quita el veneno, como la miel | forrajeo | rara — del nido de meliponas: en un árbol de cada 10 de las selvas y de cada 20 de la sabana y el eucaliptal |
-| Jalea de uva de playa | Seagrape Jelly | 6 | 0.6 | 7.2 | se bebe; quita el veneno, como la miel | — | poco común — como lo que lleva: Racimo de uva de playa |
+| Miel de monte | Melipona Honey | 5 | 0.3 | 3.0 | se bebe; quita el veneno, como la miel | forrajeo (del nido de meliponas) | rara — del nido de meliponas: en un árbol de cada 10 de las selvas y de cada 20 de la sabana y el eucaliptal |
 | Cubeta de madera con leche | Wooden Milk Bucket | — | — | — | se bebe; quita todos los efectos, como la leche | forrajeo (Cubeta) | — |
-
-## Otros
-
-| Comida | En inglés | Hambre | Saturación (×) | Saturación (puntos) | Efectos | Cómo se consigue | Qué tan común |
-|---|---|---|---|---|---|---|---|
-| Raíz de cardo confitada | Candied Eryngo | 3 | 0.5 | 3.0 | — | — | común — como lo que lleva: Cardo marino |
 
 ## Ungüentos, del mortero (no son comida)
 

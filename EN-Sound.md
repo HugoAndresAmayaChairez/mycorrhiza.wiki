@@ -12,7 +12,7 @@ Mycorrhiza changes how the world sounds. Some parts are switched off in this ver
 
 ## World subtitles
 
-The mod has 1381 sounds.
+The mod has 1385 sounds.
 
 | Group | Subtitles |
 |---|---|

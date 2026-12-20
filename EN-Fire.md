@@ -58,15 +58,15 @@
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/ebony_branch.png" width="32" height="32" alt=""> | Ebony Branch |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/barrel_cactus_branch.png" width="32" height="32" alt=""> | Barrel Cactus Segment |
 |  | Cactus Segment |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/giant_shaggy_mane_branch.png" width="32" height="32" alt=""> | Giant Shaggy Mane Stem |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/giant_chanterelle_branch.png" width="32" height="32" alt=""> | Giant Chanterelle Stem |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/giant_indigo_milk_cap_branch.png" width="32" height="32" alt=""> | Giant Indigo Milk Cap Stem |
 |  | Brown Mushroom Stem |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/giant_brown_mushroom_branch.png" width="32" height="32" alt=""> | Giant Brown Mushroom Stem |
-|  | Red Mushroom Stem |
-| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/giant_shaggy_mane_branch.png" width="32" height="32" alt=""> | Giant Shaggy Mane Stem |
 |  | Crimson Fungus Stem |
 |  | Warped Fungus Stem |
-| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/giant_indigo_milk_cap_branch.png" width="32" height="32" alt=""> | Giant Indigo Milk Cap Stem |
+|  | Red Mushroom Stem |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/giant_red_mushroom_branch.png" width="32" height="32" alt=""> | Giant Fly Agaric Stem |
-| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/giant_chanterelle_branch.png" width="32" height="32" alt=""> | Giant Chanterelle Stem |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/giant_caesars_mushroom_branch.png" width="32" height="32" alt=""> | Giant Caesar's Mushroom Stem |
 
 ## Related recipes

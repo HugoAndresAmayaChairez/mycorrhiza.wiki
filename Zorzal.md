@@ -60,7 +60,7 @@ Seis zorzales, uno por región del mundo: el mirlo común en los bosques de robl
 
 ## Las especies
 
-6 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+6 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -150,4 +150,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Zorzal muere
 - Pichón de zorzal pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/thrush_spawn_egg.png" width="32" height="32" alt="Huevo generador de zorzal" title="Huevo generador de zorzal"> Huevo generador de zorzal (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/thrush_blackbird_spawn_egg.png" width="32" height="32" alt="Huevo generador de mirlo común" title="Huevo generador de mirlo común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/thrush_american_robin_spawn_egg.png" width="32" height="32" alt="Huevo generador de zorzal petirrojo" title="Huevo generador de zorzal petirrojo"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/thrush_rufous_bellied_spawn_egg.png" width="32" height="32" alt="Huevo generador de zorzal colorado" title="Huevo generador de zorzal colorado"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/thrush_kurrichane_spawn_egg.png" width="32" height="32" alt="Huevo generador de zorzal kurrichane" title="Huevo generador de zorzal kurrichane"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/thrush_scaly_spawn_egg.png" width="32" height="32" alt="Huevo generador de zorzal dorado" title="Huevo generador de zorzal dorado"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/thrush_bassian_spawn_egg.png" width="32" height="32" alt="Huevo generador de zorzal de Bass" title="Huevo generador de zorzal de Bass"> (pestaña «Mycorrhiza: Animales» del creativo).

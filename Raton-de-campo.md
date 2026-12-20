@@ -4,7 +4,7 @@
 
 ## Las especies
 
-6 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+6 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 |  | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -72,4 +72,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Ratón muere
 - Cría de ratón chilla
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mouse_spawn_egg.png" width="32" height="32" alt="Huevo generador de ratón de campo" title="Huevo generador de ratón de campo"> Huevo generador de ratón de campo (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mouse_wood_spawn_egg.png" width="32" height="32" alt="Huevo generador de ratón de bosque" title="Huevo generador de ratón de bosque"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mouse_deer_spawn_egg.png" width="32" height="32" alt="Huevo generador de ratón ciervo" title="Huevo generador de ratón ciervo"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mouse_striped_spawn_egg.png" width="32" height="32" alt="Huevo generador de ratón listado" title="Huevo generador de ratón listado"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mouse_grass_spawn_egg.png" width="32" height="32" alt="Huevo generador de ratón de pastizal" title="Huevo generador de ratón de pastizal"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mouse_multimammate_spawn_egg.png" width="32" height="32" alt="Huevo generador de rata multimamaria" title="Huevo generador de rata multimamaria"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mouse_hopping_spawn_egg.png" width="32" height="32" alt="Huevo generador de ratón saltarín" title="Huevo generador de ratón saltarín"> (pestaña «Mycorrhiza: Animales» del creativo).

@@ -19,7 +19,7 @@ Cuatro aves de una sola forma (cuerpo largo y blanco, el lomo gris o negro, alas
 
 ## Las especies
 
-4 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+4 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -77,4 +77,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Gaviota muere
 - Pollo de gaviota pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/gull_spawn_egg.png" width="32" height="32" alt="Huevo generador de gaviota" title="Huevo generador de gaviota"> Huevo generador de gaviota (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/gull_herring_spawn_egg.png" width="32" height="32" alt="Huevo generador de gaviota argéntea" title="Huevo generador de gaviota argéntea"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/gull_kelp_spawn_egg.png" width="32" height="32" alt="Huevo generador de gaviota cocinera" title="Huevo generador de gaviota cocinera"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/gull_black_headed_spawn_egg.png" width="32" height="32" alt="Huevo generador de gaviota reidora" title="Huevo generador de gaviota reidora"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/gull_black_tailed_spawn_egg.png" width="32" height="32" alt="Huevo generador de gaviota japonesa" title="Huevo generador de gaviota japonesa"> (pestaña «Mycorrhiza: Animales» del creativo).

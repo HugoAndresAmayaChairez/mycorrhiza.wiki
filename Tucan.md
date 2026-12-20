@@ -20,7 +20,7 @@ Cuatro aves de pico enorme con una sola forma (cuerpo de loro, pico tan alto com
 
 ## Las especies
 
-4 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+4 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -73,4 +73,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Tucán muere
 - Pichón de tucán pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/toucan_spawn_egg.png" width="32" height="32" alt="Huevo generador de tucán" title="Huevo generador de tucán"> Huevo generador de tucán (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/toucan_keel_billed_spawn_egg.png" width="32" height="32" alt="Huevo generador de tucán pico iris" title="Huevo generador de tucán pico iris"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/toucan_toco_spawn_egg.png" width="32" height="32" alt="Huevo generador de tucán toco" title="Huevo generador de tucán toco"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/toucan_oriental_pied_spawn_egg.png" width="32" height="32" alt="Huevo generador de cálao pío oriental" title="Huevo generador de cálao pío oriental"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/toucan_yellow_billed_spawn_egg.png" width="32" height="32" alt="Huevo generador de cálao de pico amarillo" title="Huevo generador de cálao de pico amarillo"> (pestaña «Mycorrhiza: Animales» del creativo).

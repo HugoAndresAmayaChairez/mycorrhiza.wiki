@@ -25,7 +25,7 @@ Cuatro codornices de tres continentes, con una sola forma (una bolita en el suel
 
 ## Las especies
 
-4 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+4 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -93,4 +93,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Codorniz se lastima
 - Codorniz muere
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/quail_spawn_egg.png" width="32" height="32" alt="Huevo generador de codorniz" title="Huevo generador de codorniz"> Huevo generador de codorniz (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/quail_common_spawn_egg.png" width="32" height="32" alt="Huevo generador de codorniz común" title="Huevo generador de codorniz común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/quail_bobwhite_spawn_egg.png" width="32" height="32" alt="Huevo generador de colín de Virginia" title="Huevo generador de colín de Virginia"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/quail_gambel_spawn_egg.png" width="32" height="32" alt="Huevo generador de codorniz de Gambel" title="Huevo generador de codorniz de Gambel"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/quail_harlequin_spawn_egg.png" width="32" height="32" alt="Huevo generador de codorniz arlequín" title="Huevo generador de codorniz arlequín"> (pestaña «Mycorrhiza: Animales» del creativo).

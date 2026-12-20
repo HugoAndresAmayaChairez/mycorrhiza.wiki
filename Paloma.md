@@ -27,7 +27,7 @@ Cuatro palomas de cuatro rincones del mundo, una sola forma (cabeza chica sobre 
 
 ## Las especies
 
-4 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+4 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -81,4 +81,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Paloma muere
 - Pichón de paloma pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/dove_spawn_egg.png" width="32" height="32" alt="Huevo generador de paloma" title="Huevo generador de paloma"> Huevo generador de paloma (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/dove_collared_spawn_egg.png" width="32" height="32" alt="Huevo generador de tórtola turca" title="Huevo generador de tórtola turca"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/dove_wood_pigeon_spawn_egg.png" width="32" height="32" alt="Huevo generador de paloma torcaz" title="Huevo generador de paloma torcaz"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/dove_mourning_spawn_egg.png" width="32" height="32" alt="Huevo generador de huilota" title="Huevo generador de huilota"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/dove_spotted_spawn_egg.png" width="32" height="32" alt="Huevo generador de tórtola moteada" title="Huevo generador de tórtola moteada"> (pestaña «Mycorrhiza: Animales» del creativo).

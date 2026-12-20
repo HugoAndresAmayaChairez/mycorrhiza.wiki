@@ -92,7 +92,7 @@ Ocho ardillas de árbol, una por región del mundo: la roja (Europa y el norte d
 
 ## Las especies
 
-8 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+8 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 |  | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -205,4 +205,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Ardilla muere
 - Cría de ardilla chilla
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/squirrel_spawn_egg.png" width="32" height="32" alt="Huevo generador de ardilla" title="Huevo generador de ardilla"> Huevo generador de ardilla (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/squirrel_red_spawn_egg.png" width="32" height="32" alt="Huevo generador de ardilla roja" title="Huevo generador de ardilla roja"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/squirrel_grey_spawn_egg.png" width="32" height="32" alt="Huevo generador de ardilla gris" title="Huevo generador de ardilla gris"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/squirrel_american_red_spawn_egg.png" width="32" height="32" alt="Huevo generador de ardilla roja americana" title="Huevo generador de ardilla roja americana"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/squirrel_abert_spawn_egg.png" width="32" height="32" alt="Huevo generador de ardilla de Abert" title="Huevo generador de ardilla de Abert"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/squirrel_japanese_spawn_egg.png" width="32" height="32" alt="Huevo generador de ardilla japonesa" title="Huevo generador de ardilla japonesa"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/squirrel_palm_spawn_egg.png" width="32" height="32" alt="Huevo generador de ardilla de las palmeras" title="Huevo generador de ardilla de las palmeras"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/squirrel_bush_spawn_egg.png" width="32" height="32" alt="Huevo generador de ardilla de matorral de Smith" title="Huevo generador de ardilla de matorral de Smith"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/squirrel_red_tailed_spawn_egg.png" width="32" height="32" alt="Huevo generador de ardilla colorada" title="Huevo generador de ardilla colorada"> (pestaña «Mycorrhiza: Animales» del creativo).

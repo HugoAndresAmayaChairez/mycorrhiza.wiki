@@ -34,7 +34,7 @@ Siete formas del Viejo Mundo (en América no hay erizos: ahí va el tlacuache): 
 
 ## Las especies
 
-7 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+7 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 |  | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -149,4 +149,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Erizo se lastima
 - Erizo muere
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hedgehog_spawn_egg.png" width="32" height="32" alt="Huevo generador de erizo" title="Huevo generador de erizo"> Huevo generador de erizo (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hedgehog_european_spawn_egg.png" width="32" height="32" alt="Huevo generador de erizo europeo" title="Huevo generador de erizo europeo"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hedgehog_amur_spawn_egg.png" width="32" height="32" alt="Huevo generador de erizo del Amur" title="Huevo generador de erizo del Amur"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hedgehog_four_toed_spawn_egg.png" width="32" height="32" alt="Huevo generador de erizo de vientre blanco" title="Huevo generador de erizo de vientre blanco"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hedgehog_long_eared_spawn_egg.png" width="32" height="32" alt="Huevo generador de erizo orejudo" title="Huevo generador de erizo orejudo"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hedgehog_streaked_tenrec_spawn_egg.png" width="32" height="32" alt="Huevo generador de tenrec rayado" title="Huevo generador de tenrec rayado"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hedgehog_lesser_tenrec_spawn_egg.png" width="32" height="32" alt="Huevo generador de tenrec erizo menor" title="Huevo generador de tenrec erizo menor"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hedgehog_echidna_spawn_egg.png" width="32" height="32" alt="Huevo generador de equidna de hocico corto" title="Huevo generador de equidna de hocico corto"> (pestaña «Mycorrhiza: Animales» del creativo).

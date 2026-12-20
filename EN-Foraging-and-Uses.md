@@ -53,6 +53,7 @@ A lot of the ground can be picked up by hand, and almost every plant is good for
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sour_fig.png" width="32" height="32" alt="Sour Fig" title="Sour Fig"> | Sour Fig |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/candied_eryngo.png" width="32" height="32" alt="Candied Eryngo" title="Candied Eryngo"> | Candied Eryngo |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/carrageen_jelly.png" width="32" height="32" alt="Carrageen Jelly" title="Carrageen Jelly"> | Carrageen Jelly |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/capers.png" width="32" height="32" alt="Capers" title="Capers"> | Capers |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/oyster_mushroom.png" width="32" height="32" alt="Oyster Mushroom" title="Oyster Mushroom"> | Oyster Mushroom |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/puffball.png" width="32" height="32" alt="Puffball" title="Puffball"> | Puffball |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/porcini.png" width="32" height="32" alt="Porcini" title="Porcini"> | Porcini |
@@ -80,6 +81,7 @@ A lot of the ground can be picked up by hand, and almost every plant is good for
 | Smoked Salmon | Smoked Salmon |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/smoked_mushrooms.png" width="32" height="32" alt="Smoked Mushrooms" title="Smoked Mushrooms"> | Smoked Mushrooms |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/smoked_egg.png" width="32" height="32" alt="Smoked Egg" title="Smoked Egg"> | Smoked Egg |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/roasted_insect_meat.png" width="32" height="32" alt="Roasted Insect Meat" title="Roasted Insect Meat"> | Roasted Insect Meat |
 
 ## Related recipes
 

@@ -17,7 +17,7 @@ Cinco nutrias reales de cinco partes del mundo, cada una en sus tierras: la nutr
 <details><summary>Los números (para los curiosos)</summary>
 
 - A cuántos bloques un jugador la asusta (agachado, 4.0). — **10.0**
-- Cuánto aguanta bajo el agua (ticks) antes de subir a respirar. — **160**
+- Cuánto aguanta bajo el agua (ticks) antes de subir a respirar. — **600**
 - Cuánto le dura una comida antes de volver a cazar (ticks, lo menos; 2400 lo más). — **1200**
 - Cuántas crías salen detrás de la madre, a lo más. — **2**
 - Cuántas nutrias están despiertas cerca de cada jugador, como máximo. — **3**
@@ -29,7 +29,7 @@ Cinco nutrias reales de cinco partes del mundo, cada una en sus tierras: la nutr
 
 ## Las especies
 
-5 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+5 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 |  | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -49,6 +49,7 @@ Cinco nutrias reales de cinco partes del mundo, cada una en sus tierras: la nutr
 - **Voz (contacto):** chirridos cortos
 - **Voz (alarma):** un resoplido seco
 - **Crías por camada:** de 2 a 3
+- **Anda:** de día
 
 ### Nutria de río norteamericana
 
@@ -60,6 +61,7 @@ Cinco nutrias reales de cinco partes del mundo, cada una en sus tierras: la nutr
 - **Voz (contacto):** un gorgoteo de risa entre ellas
 - **Voz (alarma):** un resoplido
 - **Crías por camada:** de 2 a 4
+- **Anda:** de día
 
 ### Nutria neotropical
 
@@ -71,6 +73,7 @@ Cinco nutrias reales de cinco partes del mundo, cada una en sus tierras: la nutr
 - **Voz (contacto):** chirridos
 - **Voz (alarma):** un resoplido
 - **Crías por camada:** de 2 a 3
+- **Anda:** de día
 
 ### Nutria africana sin garras
 
@@ -82,6 +85,7 @@ Cinco nutrias reales de cinco partes del mundo, cada una en sus tierras: la nutr
 - **Voz (contacto):** chirridos y gorgoteos
 - **Voz (alarma):** un resoplido fuerte
 - **Crías por camada:** de 2 a 3
+- **Anda:** de día
 
 ### Nutria lisa
 
@@ -109,4 +113,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Nutria muere
 - Cría de nutria chilla
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/otter_spawn_egg.png" width="32" height="32" alt="Huevo generador de nutria" title="Huevo generador de nutria"> Huevo generador de nutria (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/otter_eurasian_spawn_egg.png" width="32" height="32" alt="Huevo generador de nutria europea" title="Huevo generador de nutria europea"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/otter_north_american_spawn_egg.png" width="32" height="32" alt="Huevo generador de nutria de río norteamericana" title="Huevo generador de nutria de río norteamericana"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/otter_neotropical_spawn_egg.png" width="32" height="32" alt="Huevo generador de nutria neotropical" title="Huevo generador de nutria neotropical"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/otter_african_clawless_spawn_egg.png" width="32" height="32" alt="Huevo generador de nutria africana sin garras" title="Huevo generador de nutria africana sin garras"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/otter_smooth_coated_spawn_egg.png" width="32" height="32" alt="Huevo generador de nutria lisa" title="Huevo generador de nutria lisa"> (pestaña «Mycorrhiza: Animales» del creativo).

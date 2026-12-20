@@ -12,16 +12,20 @@ Everything you can eat or drink in Mycorrhiza: how much it fills, what it does a
 | Blackberries | Zarzamoras | 2 | 0.1 | 0.4 | — | forage | uncommon — 7 biomes, a patch every 3 chunks |
 | Blueberries | Arándanos | 1 | 0.3 | 0.6 | eaten fast, as dried kelp | forage | common — 15 biomes, a patch every 5 chunks |
 | Caesar's Mushroom | Yemita | 3 | 0.3 | 1.8 | — | forage | uncommon — at the foot of oak, dark oak, cork oak, in 4 biomes |
-| Chanterelle | Rebozuelo | 1 | 0.3 | 0.6 | — | forage | uncommon — at the foot of oak, birch, dark oak, red poplar, orange poplar, yellow poplar, in 5 biomes |
+| Capers | Alcaparras | 2 | 0.1 | 0.4 | — | forage | common — 15 biomes, 10 patches per chunk |
+| Chanterelle | Duraznillo | 1 | 0.3 | 0.6 | — | forage | uncommon — at the foot of oak, birch, dark oak, red poplar, orange poplar, yellow poplar, in 5 biomes |
 | Coconut Flesh | Pulpa de coco | 4 | 0.3 | 2.4 | — | forage | uncommon — from a cracked coconut, of the palms: 1 biome, 1 patches per chunk |
+| Crab | Cangrejo | 2 | 0.1 | 0.4 | — | caught in the water or on the shore | — |
+| Crayfish | Cangrejo de río | 1 | 0.1 | 0.2 | — | caught in the water or on the shore | — |
 | Currants | Grosellas | 2 | 0.1 | 0.4 | — | forage | uncommon — 8 biomes, a patch every 5 chunks |
 | Fiddleheads | Brotes de helecho | 1 | 0.3 | 0.6 | sometimes Hunger (30%, 30 s), as raw chicken | forage | common — 13 biomes, 32 patches per chunk |
 | Glasswort | Salicornia | 2 | 0.3 | 1.2 | — | forage | common — 3 biomes, 10 patches per chunk |
 | Grub | Larva | 1 | 0.3 | 0.6 | — | forage | rare — from the acorn granary and the woodpecker (hand-written note) |
-| Indigo Milk Cap | Lactario índigo | 1 | 0.3 | 0.6 | — | forage | uncommon — at the foot of pine, oak, in 6 biomes |
-| Shaggy Mane | Coprino melenudo | 1 | 0.3 | 0.6 | — | forage | rare — at the foot of weeping willow, bald cypress, in 2 biomes |
+| Indigo Milk Cap | Hongo azul | 1 | 0.3 | 0.6 | — | forage | uncommon — at the foot of pine, oak, in 6 biomes |
+| Shaggy Mane | Barbuda | 1 | 0.3 | 0.6 | — | forage | rare — at the foot of weeping willow, bald cypress, in 2 biomes |
 | Lime | Limón | 2 | 0.1 | 0.4 | — | forage | uncommon — from lime tree leaves: 2 biomes, 1 patches per chunk |
 | Manzanita Berries | Pingüicas | 2 | 0.1 | 0.4 | — | forage | common — 8 biomes, 2 patches per chunk |
+| Minnow | Pececillo | 1 | 0.1 | 0.2 | — | caught in the water or on the shore | — |
 | Melon Slice | Rebanada de melón | 2 | 0.3 | 1.2 | — | forage | rare — cutting a melon with a sword or an axe: 2 biomes, a patch every 36 chunks |
 | Prickly Pear Pad | Penca de nopal | 2 | 0.3 | 1.2 | — | forage | uncommon — from prickly pear pads: 2 biomes, 1 patches per chunk |
 | Orange | Naranja | 4 | 0.3 | 2.4 | — | forage | uncommon — from the flowering leaves of orange trees: 2 biomes, 1 patches per chunk |
@@ -48,15 +52,56 @@ Everything you can eat or drink in Mycorrhiza: how much it fills, what it does a
 | Quinoa | Quinoa | 2 | 0.3 | 1.2 | — | crop | rare — 2 biomes, a patch every 10 chunks |
 | Taro | Taro | 1 | 0.3 | 0.6 | — | crop | rare — 5 biomes, a patch every 10 chunks |
 
+## Butcher cuts, raw and cooked
+
+| Food | Spanish | Hunger | Saturation (×) | Saturation pts | Effects | How | How common |
+|---|---|---|---|---|---|---|---|
+| Raw Beef Shoulder | Paleta de res cruda | 2 | 0.3 | 1.2 | — | butchering | — |
+| Raw Beef Ribs | Costillas de res crudas | 2 | 0.3 | 1.2 | — | butchering | — |
+| Raw Beef Leg | Pierna de res cruda | 2 | 0.3 | 1.2 | — | butchering | — |
+| Raw Drumstick | Muslo de pollo crudo | 1 | 0.3 | 0.6 | sometimes Hunger (30%, 30 s), as raw chicken | butchering | — |
+| Roast Beef Shoulder | Paleta de res asada | 3 | 0.8 | 4.8 | — | cooked | — |
+| Cooked Beef Ribs | Costillas de res asadas | 5 | 0.8 | 8.0 | — | cooked | — |
+| Roast Beef Leg | Pierna de res asada | 4 | 0.8 | 6.4 | — | cooked | — |
+| Cooked Drumstick | Muslo de pollo asado | 2 | 0.6 | 2.4 | — | cooked | — |
+| Roast Duck | Pato asado | 6 | 0.6 | 7.2 | — | cooked | — |
+| Roast Goat Leg | Pierna de cabra asada | 3 | 0.8 | 4.8 | — | cooked | — |
+| Cooked Goat Ribs | Costillas de cabra asadas | 4 | 0.8 | 6.4 | — | cooked | — |
+| Roast Leg of Mutton | Pierna de cordero asada | 3 | 0.8 | 4.8 | — | cooked | — |
+| Roast Mutton Shoulder | Paleta de cordero asada | 2 | 0.8 | 3.2 | — | cooked | — |
+| Roast Opossum | Tlacuache asado | 5 | 0.6 | 6.0 | — | cooked | — |
+| Roast Pigeon | Pichón asado | 5 | 0.6 | 6.0 | — | cooked | — |
+| Roast Pork Belly | Panceta de cerdo asada | 4 | 0.8 | 6.4 | — | cooked | — |
+| Roast Pork Leg | Pierna de cerdo asada | 4 | 0.8 | 6.4 | — | cooked | — |
+| Roast Pork Shoulder | Paleta de cerdo asada | 3 | 0.8 | 4.8 | — | cooked | — |
+| Cooked Snake Meat | Carne de serpiente asada | 4 | 0.6 | 4.8 | — | cooked | — |
+| Roast Squirrel | Ardilla asada | 4 | 0.6 | 4.8 | — | cooked | — |
+| Raw Goat Leg | Pierna de cabra cruda | 2 | 0.3 | 1.2 | — | butchering | — |
+| Raw Goat Ribs | Costillas de cabra crudas | 2 | 0.3 | 1.2 | — | butchering | — |
+| Raw Leg of Mutton | Pierna de cordero cruda | 2 | 0.3 | 1.2 | — | butchering | — |
+| Raw Mutton Shoulder | Paleta de cordero cruda | 1 | 0.3 | 0.6 | — | butchering | — |
+| Raw Pork Belly | Panceta de cerdo cruda | 2 | 0.3 | 1.2 | — | butchering | — |
+| Raw Pork Leg | Pierna de cerdo cruda | 2 | 0.3 | 1.2 | — | butchering | — |
+| Raw Pork Shoulder | Paleta de cerdo cruda | 2 | 0.3 | 1.2 | — | butchering | — |
+| Raw Duck | Pato crudo | 2 | 0.3 | 1.2 | sometimes Hunger (30%, 30 s), as raw chicken | butchering | — |
+| Raw Opossum | Tlacuache crudo | 2 | 0.3 | 1.2 | — | butchering | — |
+| Raw Pigeon | Pichón crudo | 2 | 0.3 | 1.2 | sometimes Hunger (30%, 30 s), as raw chicken | butchering | — |
+| Raw Squirrel | Ardilla cruda | 1 | 0.3 | 0.6 | — | butchering | — |
+| Raw Snake Meat | Carne de serpiente cruda | 1 | 0.3 | 0.6 | sometimes Hunger (30%, 30 s), as raw chicken | butchering | — |
+
 ## Cooked in a furnace, smoker or on a campfire
 
 | Food | Spanish | Hunger | Saturation (×) | Saturation pts | Effects | How | How common |
 |---|---|---|---|---|---|---|---|
 | Baked Taro | Taro asado | 5 | 0.6 | 6.0 | — | cooked | rare — as its ingredients |
+| Cooked Crab | Cangrejo cocido | 4 | 0.6 | 4.8 | — | cooked | — |
+| Cooked Crayfish | Cangrejo de río cocido | 3 | 0.6 | 3.6 | — | cooked | — |
 | Cooked Fiddleheads | Brotes de helecho cocidos | 4 | 0.6 | 4.8 | — | cooked | common — as its ingredients |
 | Cooked Quail | Codorniz asada | 5 | 0.6 | 6.0 | — | cooked | — |
+| Cooked Snail | Caracol asado | 3 | 0.6 | 3.6 | — | cooked | — |
 | Fried Egg | Huevo estrellado | 4 | 0.6 | 4.8 | — | cooked | uncommon — from an egg of the mod's birds (their nests) (hand-written note) |
 | Pepitas | Pepitas | 2 | 0.6 | 2.4 | — | cooked | — |
+| Roasted Insect Meat | Carne de insecto asada | 2 | 0.3 | 1.2 | — | cooked | common — by roasting insect meat (hand-written note) |
 | Roasted Maize Cob | Elote asado | 5 | 0.6 | 6.0 | — | cooked | rare — as its ingredients |
 | Roasted Mushrooms | Hongos asados | 5 | 0.6 | 6.0 | — | cooked | common — as its ingredients |
 | Roasted Prickly Pear Pad | Nopal asado | 4 | 0.6 | 4.8 | — | cooked | uncommon — as its ingredients |
@@ -95,15 +140,21 @@ Everything you can eat or drink in Mycorrhiza: how much it fills, what it does a
 
 | Food | Spanish | Hunger | Saturation (×) | Saturation pts | Effects | How | How common |
 |---|---|---|---|---|---|---|---|
-| Birch Syrup | Jarabe de abedul | — | — | — | drunk; Speed I, 15 s | clay pot (bottle) | — |
+| Birch Syrup | Jarabe de abedul | 6 | 0.1 | 1.2 | drunk; Speed I, 15 s | clay pot (bottle) | — |
 | Bogbean Tea | Té de trébol de agua | — | — | — | drunk; Haste I, 30 s | clay pot (bottle) | common — as its ingredients |
+| Candied Eryngo | Raíz de cardo confitada | 3 | 0.5 | 3.0 | — | clay pot (sugar, makes two) | common — as its ingredients |
 | Resurrection Plant Tea | Té de doradilla | — | — | — | drunk; Absorption I, 30 s | clay pot (bottle) | common — as its ingredients |
 | Elder Tea | Té de saúco | — | — | — | drunk; Regeneration I, 10 s | clay pot (bottle) | common — as its ingredients |
 | Eucalyptus Tea | Té de eucalipto | — | — | — | drunk; Water Breathing I, 30 s | clay pot (bottle) | — |
+| Green Soup | Sopa verde | 6 | 0.6 | 7.2 | — | clay pot (bowl) | common — as its ingredients |
 | Horsetail Tea | Té de cola de caballo | — | — | — | drunk; Absorption I, 30 s | clay pot (bottle) | common — as its ingredients |
 | Lavender Tea | Té de lavanda | — | — | — | drunk; Slow Falling I, 15 s | clay pot (bottle) | common — as its ingredients |
 | Maidenhair Tea | Té de culantrillo | — | — | — | drunk; Water Breathing I, 30 s | clay pot (bottle) | common — as its ingredients |
-| Palm Honey | Miel de palma | — | — | — | drunk; Speed I, 15 s | clay pot (bottle) | — |
+| Mushroom Broth | Caldo de hongos | 6 | 0.6 | 7.2 | — | clay pot (bowl) | common — as its ingredients |
+| Palm Honey | Miel de palma | 6 | 0.1 | 1.2 | drunk; Speed I, 15 s | clay pot (bottle) | — |
+| Porridge | Gachas | 6 | 0.6 | 7.2 | — | clay pot (bowl) | common — as its ingredients |
+| Seagrape Jelly | Jalea de uva de playa | 6 | 0.6 | 7.2 | drunk; cures Poison, as honey | clay pot (bottle) | uncommon — as its ingredients |
+| Seaweed Soup | Sopa de algas | 6 | 0.6 | 7.2 | — | clay pot (bowl) | common — as its ingredients |
 | Snow Lotus Tea | Té de loto de nieve | — | — | — | drunk; Jump Boost I, 20 s | clay pot (bottle) | common — as its ingredients |
 
 ## Drinks
@@ -112,14 +163,7 @@ Everything you can eat or drink in Mycorrhiza: how much it fills, what it does a
 |---|---|---|---|---|---|---|---|
 | Aguamiel Bottle | Botella de aguamiel | 3 | 0.2 | 1.2 | drunk | forage | uncommon — a bottle on a scraped maguey: 5 biomes, a patch every 4 chunks |
 | Melipona Honey | Miel de monte | 5 | 0.3 | 3.0 | drunk; cures Poison, as honey | forage | rare — from the stingless bee nest: on one tree in 10 in jungles, one in 20 in savannas (hand-written note) |
-| Seagrape Jelly | Jalea de uva de playa | 6 | 0.6 | 7.2 | drunk; cures Poison, as honey | — | uncommon — as its ingredients |
 | Wooden Milk Bucket | Cubeta de madera con leche | — | — | — | drunk; clears every effect, as milk | forage | — |
-
-## Others
-
-| Food | Spanish | Hunger | Saturation (×) | Saturation pts | Effects | How | How common |
-|---|---|---|---|---|---|---|---|
-| Candied Eryngo | Raíz de cardo confitada | 3 | 0.5 | 3.0 | — | — | common — as its ingredients |
 
 ## Ointments, from the mortar (not foods)
 

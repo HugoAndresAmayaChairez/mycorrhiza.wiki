@@ -47,7 +47,7 @@ Cinco cenzontles y calandrias, uno por región de América (no hay cenzontles fu
 
 ## Las especies
 
-5 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+5 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -127,4 +127,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Cenzontle imita
 - Pichón de cenzontle pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mockingbird_spawn_egg.png" width="32" height="32" alt="Huevo generador de cenzontle" title="Huevo generador de cenzontle"> Huevo generador de cenzontle (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mockingbird_northern_spawn_egg.png" width="32" height="32" alt="Huevo generador de cenzontle norteño" title="Huevo generador de cenzontle norteño"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mockingbird_tropical_spawn_egg.png" width="32" height="32" alt="Huevo generador de cenzontle tropical" title="Huevo generador de cenzontle tropical"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mockingbird_chalk_browed_spawn_egg.png" width="32" height="32" alt="Huevo generador de calandria grande" title="Huevo generador de calandria grande"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mockingbird_white_banded_spawn_egg.png" width="32" height="32" alt="Huevo generador de calandria real" title="Huevo generador de calandria real"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mockingbird_patagonian_spawn_egg.png" width="32" height="32" alt="Huevo generador de calandria patagónica" title="Huevo generador de calandria patagónica"> (pestaña «Mycorrhiza: Animales» del creativo).

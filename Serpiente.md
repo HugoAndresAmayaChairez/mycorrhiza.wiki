@@ -4,7 +4,7 @@
 
 ## Las especies
 
-4 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+4 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 |  | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -54,4 +54,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Serpiente muere
 - Cría de serpiente sisea
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/snake_spawn_egg.png" width="32" height="32" alt="Huevo generador de serpiente" title="Huevo generador de serpiente"> Huevo generador de serpiente (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/snake_grass_spawn_egg.png" width="32" height="32" alt="Huevo generador de culebra de collar" title="Huevo generador de culebra de collar"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/snake_garter_spawn_egg.png" width="32" height="32" alt="Huevo generador de culebra listonada" title="Huevo generador de culebra listonada"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/snake_rattlesnake_spawn_egg.png" width="32" height="32" alt="Huevo generador de víbora de cascabel de diamantes" title="Huevo generador de víbora de cascabel de diamantes"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/snake_horned_viper_spawn_egg.png" width="32" height="32" alt="Huevo generador de víbora cornuda" title="Huevo generador de víbora cornuda"> (pestaña «Mycorrhiza: Animales» del creativo).

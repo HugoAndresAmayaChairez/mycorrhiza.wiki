@@ -30,7 +30,7 @@ Cuatro córvidos de cuatro rincones del mundo, una sola forma (pico grueso, pata
 
 ## Las especies
 
-4 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+4 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -88,4 +88,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Córvido muere
 - Pichón de córvido pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/corvid_spawn_egg.png" width="32" height="32" alt="Huevo generador de córvido" title="Huevo generador de córvido"> Huevo generador de córvido (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/corvid_carrion_spawn_egg.png" width="32" height="32" alt="Huevo generador de corneja negra" title="Huevo generador de corneja negra"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/corvid_raven_spawn_egg.png" width="32" height="32" alt="Huevo generador de cuervo grande" title="Huevo generador de cuervo grande"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/corvid_magpie_spawn_egg.png" width="32" height="32" alt="Huevo generador de urraca" title="Huevo generador de urraca"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/corvid_pied_spawn_egg.png" width="32" height="32" alt="Huevo generador de cuervo pío" title="Huevo generador de cuervo pío"> (pestaña «Mycorrhiza: Animales» del creativo).

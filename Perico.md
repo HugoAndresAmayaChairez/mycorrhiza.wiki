@@ -68,7 +68,7 @@ Cuatro pericos de cuatro continentes: la cotorra argentina (sabana, meseta de sa
 
 ## Las especies
 
-4 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+4 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -143,4 +143,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Perico muere
 - Pichón de perico pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/parakeet_spawn_egg.png" width="32" height="32" alt="Huevo generador de perico" title="Huevo generador de perico"> Huevo generador de perico (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/parakeet_monk_spawn_egg.png" width="32" height="32" alt="Huevo generador de cotorra argentina" title="Huevo generador de cotorra argentina"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/parakeet_budgerigar_spawn_egg.png" width="32" height="32" alt="Huevo generador de periquito australiano" title="Huevo generador de periquito australiano"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/parakeet_rose_ringed_spawn_egg.png" width="32" height="32" alt="Huevo generador de cotorra de Kramer" title="Huevo generador de cotorra de Kramer"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/parakeet_austral_spawn_egg.png" width="32" height="32" alt="Huevo generador de cachaña" title="Huevo generador de cachaña"> (pestaña «Mycorrhiza: Animales» del creativo).

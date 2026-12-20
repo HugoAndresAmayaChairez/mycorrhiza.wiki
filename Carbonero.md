@@ -65,7 +65,7 @@ Cinco carboneros y herrerillos: el carbonero común y el herrerillo común junto
 
 ## Las especies
 
-5 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+5 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -160,4 +160,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Carbonero muere
 - Pichón de carbonero pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/tit_spawn_egg.png" width="32" height="32" alt="Huevo generador de carbonero" title="Huevo generador de carbonero"> Huevo generador de carbonero (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/tit_great_spawn_egg.png" width="32" height="32" alt="Huevo generador de carbonero común" title="Huevo generador de carbonero común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/tit_blue_spawn_egg.png" width="32" height="32" alt="Huevo generador de herrerillo común" title="Huevo generador de herrerillo común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/tit_chickadee_spawn_egg.png" width="32" height="32" alt="Huevo generador de carbonero cabecinegro" title="Huevo generador de carbonero cabecinegro"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/tit_southern_black_spawn_egg.png" width="32" height="32" alt="Huevo generador de carbonero negro sureño" title="Huevo generador de carbonero negro sureño"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/tit_varied_spawn_egg.png" width="32" height="32" alt="Huevo generador de herrerillo variado" title="Huevo generador de herrerillo variado"> (pestaña «Mycorrhiza: Animales» del creativo).

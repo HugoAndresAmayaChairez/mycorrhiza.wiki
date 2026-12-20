@@ -74,6 +74,18 @@
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sea_lettuce.png" width="64" height="64" alt="Sea Lettuce" title="Sea Lettuce"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><sub>Dried Kelp</sub></td></tr></table></td></tr></table>
 
+#### Roast Squirrel
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_squirrel.png" width="64" height="64" alt="Raw Squirrel" title="Raw Squirrel"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_squirrel.png" width="64" height="64" alt="Roast Squirrel" title="Roast Squirrel"></td></tr></table></td></tr></table>
+
+#### Roast Squirrel
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_squirrel.png" width="64" height="64" alt="Raw Squirrel" title="Raw Squirrel"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_squirrel.png" width="64" height="64" alt="Roast Squirrel" title="Roast Squirrel"></td></tr></table></td></tr></table>
+
+#### Roast Squirrel
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_squirrel.png" width="64" height="64" alt="Raw Squirrel" title="Raw Squirrel"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_squirrel.png" width="64" height="64" alt="Roast Squirrel" title="Roast Squirrel"></td></tr></table></td></tr></table>
+
 #### Smoked Cod
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><sub>Cod</sub></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><sub>Smoked Cod</sub></td></tr></table></td></tr></table>
@@ -150,6 +162,30 @@
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/snail.png" width="64" height="64" alt="Snail" title="Snail"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_snail.png" width="64" height="64" alt="Cooked Snail" title="Cooked Snail"></td></tr></table></td></tr></table>
 
+#### Roasted Insect Meat
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/insect_meat.png" width="64" height="64" alt="Insect Meat" title="Insect Meat"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/roasted_insect_meat.png" width="64" height="64" alt="Roasted Insect Meat" title="Roasted Insect Meat"></td></tr></table></td></tr></table>
+
+#### Roasted Insect Meat
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/insect_meat.png" width="64" height="64" alt="Insect Meat" title="Insect Meat"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/roasted_insect_meat.png" width="64" height="64" alt="Roasted Insect Meat" title="Roasted Insect Meat"></td></tr></table></td></tr></table>
+
+#### Roasted Insect Meat
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/insect_meat.png" width="64" height="64" alt="Insect Meat" title="Insect Meat"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/roasted_insect_meat.png" width="64" height="64" alt="Roasted Insect Meat" title="Roasted Insect Meat"></td></tr></table></td></tr></table>
+
+#### Cooked Snake Meat
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/snake_meat.png" width="64" height="64" alt="Raw Snake Meat" title="Raw Snake Meat"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_snake_meat.png" width="64" height="64" alt="Cooked Snake Meat" title="Cooked Snake Meat"></td></tr></table></td></tr></table>
+
+#### Cooked Snake Meat
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/snake_meat.png" width="64" height="64" alt="Raw Snake Meat" title="Raw Snake Meat"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_snake_meat.png" width="64" height="64" alt="Cooked Snake Meat" title="Cooked Snake Meat"></td></tr></table></td></tr></table>
+
+#### Cooked Snake Meat
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/snake_meat.png" width="64" height="64" alt="Raw Snake Meat" title="Raw Snake Meat"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_snake_meat.png" width="64" height="64" alt="Cooked Snake Meat" title="Cooked Snake Meat"></td></tr></table></td></tr></table>
+
 #### Ash
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/bracken.png" width="64" height="64" alt="Bracken" title="Bracken"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/ash.png" width="64" height="64" alt="Ash" title="Ash"></td></tr></table></td></tr></table>
@@ -193,6 +229,30 @@
 #### Smoked Mutton
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><sub>Mutton</sub></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><sub>Smoked Mutton</sub></td></tr></table></td></tr></table>
+
+#### Cooked Goat Ribs
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/goat_ribs.png" width="64" height="64" alt="Raw Goat Ribs" title="Raw Goat Ribs"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_goat_ribs.png" width="64" height="64" alt="Cooked Goat Ribs" title="Cooked Goat Ribs"></td></tr></table></td></tr></table>
+
+#### Cooked Goat Ribs
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/goat_ribs.png" width="64" height="64" alt="Raw Goat Ribs" title="Raw Goat Ribs"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_goat_ribs.png" width="64" height="64" alt="Cooked Goat Ribs" title="Cooked Goat Ribs"></td></tr></table></td></tr></table>
+
+#### Cooked Goat Ribs
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/goat_ribs.png" width="64" height="64" alt="Raw Goat Ribs" title="Raw Goat Ribs"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_goat_ribs.png" width="64" height="64" alt="Cooked Goat Ribs" title="Cooked Goat Ribs"></td></tr></table></td></tr></table>
+
+#### Cooked Beef Ribs
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/beef_ribs.png" width="64" height="64" alt="Raw Beef Ribs" title="Raw Beef Ribs"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_beef_ribs.png" width="64" height="64" alt="Cooked Beef Ribs" title="Cooked Beef Ribs"></td></tr></table></td></tr></table>
+
+#### Cooked Beef Ribs
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/beef_ribs.png" width="64" height="64" alt="Raw Beef Ribs" title="Raw Beef Ribs"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_beef_ribs.png" width="64" height="64" alt="Cooked Beef Ribs" title="Cooked Beef Ribs"></td></tr></table></td></tr></table>
+
+#### Cooked Beef Ribs
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/beef_ribs.png" width="64" height="64" alt="Raw Beef Ribs" title="Raw Beef Ribs"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_beef_ribs.png" width="64" height="64" alt="Cooked Beef Ribs" title="Cooked Beef Ribs"></td></tr></table></td></tr></table>
 
 #### Roasted Maize Cob
 
@@ -246,6 +306,18 @@
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/marshmallow.png" width="64" height="64" alt="Marshmallow" title="Marshmallow"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 5 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/toasted_marshmallow.png" width="64" height="64" alt="Toasted Marshmallow" title="Toasted Marshmallow"></td></tr></table></td></tr></table>
 
+#### Cooked Drumstick
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/chicken_leg.png" width="64" height="64" alt="Raw Drumstick" title="Raw Drumstick"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_chicken_leg.png" width="64" height="64" alt="Cooked Drumstick" title="Cooked Drumstick"></td></tr></table></td></tr></table>
+
+#### Cooked Drumstick
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/chicken_leg.png" width="64" height="64" alt="Raw Drumstick" title="Raw Drumstick"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_chicken_leg.png" width="64" height="64" alt="Cooked Drumstick" title="Cooked Drumstick"></td></tr></table></td></tr></table>
+
+#### Cooked Drumstick
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/chicken_leg.png" width="64" height="64" alt="Raw Drumstick" title="Raw Drumstick"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_chicken_leg.png" width="64" height="64" alt="Cooked Drumstick" title="Cooked Drumstick"></td></tr></table></td></tr></table>
+
 #### Roasted Prickly Pear Pad
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_pad.png" width="64" height="64" alt="Prickly Pear Pad" title="Prickly Pear Pad"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/roasted_nopal.png" width="64" height="64" alt="Roasted Prickly Pear Pad" title="Roasted Prickly Pear Pad"></td></tr></table></td></tr></table>
@@ -257,6 +329,42 @@
 #### Roasted Prickly Pear Pad
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_pad.png" width="64" height="64" alt="Prickly Pear Pad" title="Prickly Pear Pad"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/roasted_nopal.png" width="64" height="64" alt="Roasted Prickly Pear Pad" title="Roasted Prickly Pear Pad"></td></tr></table></td></tr></table>
+
+#### Roast Pork Shoulder
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pork_shoulder.png" width="64" height="64" alt="Raw Pork Shoulder" title="Raw Pork Shoulder"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pork_shoulder.png" width="64" height="64" alt="Roast Pork Shoulder" title="Roast Pork Shoulder"></td></tr></table></td></tr></table>
+
+#### Roast Pork Shoulder
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pork_shoulder.png" width="64" height="64" alt="Raw Pork Shoulder" title="Raw Pork Shoulder"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pork_shoulder.png" width="64" height="64" alt="Roast Pork Shoulder" title="Roast Pork Shoulder"></td></tr></table></td></tr></table>
+
+#### Roast Pork Shoulder
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pork_shoulder.png" width="64" height="64" alt="Raw Pork Shoulder" title="Raw Pork Shoulder"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pork_shoulder.png" width="64" height="64" alt="Roast Pork Shoulder" title="Roast Pork Shoulder"></td></tr></table></td></tr></table>
+
+#### Roast Mutton Shoulder
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mutton_shoulder.png" width="64" height="64" alt="Raw Mutton Shoulder" title="Raw Mutton Shoulder"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_mutton_shoulder.png" width="64" height="64" alt="Roast Mutton Shoulder" title="Roast Mutton Shoulder"></td></tr></table></td></tr></table>
+
+#### Roast Mutton Shoulder
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mutton_shoulder.png" width="64" height="64" alt="Raw Mutton Shoulder" title="Raw Mutton Shoulder"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_mutton_shoulder.png" width="64" height="64" alt="Roast Mutton Shoulder" title="Roast Mutton Shoulder"></td></tr></table></td></tr></table>
+
+#### Roast Mutton Shoulder
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mutton_shoulder.png" width="64" height="64" alt="Raw Mutton Shoulder" title="Raw Mutton Shoulder"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_mutton_shoulder.png" width="64" height="64" alt="Roast Mutton Shoulder" title="Roast Mutton Shoulder"></td></tr></table></td></tr></table>
+
+#### Roast Beef Shoulder
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/beef_chuck.png" width="64" height="64" alt="Raw Beef Shoulder" title="Raw Beef Shoulder"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_beef_chuck.png" width="64" height="64" alt="Roast Beef Shoulder" title="Roast Beef Shoulder"></td></tr></table></td></tr></table>
+
+#### Roast Beef Shoulder
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/beef_chuck.png" width="64" height="64" alt="Raw Beef Shoulder" title="Raw Beef Shoulder"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_beef_chuck.png" width="64" height="64" alt="Roast Beef Shoulder" title="Roast Beef Shoulder"></td></tr></table></td></tr></table>
+
+#### Roast Beef Shoulder
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/beef_chuck.png" width="64" height="64" alt="Raw Beef Shoulder" title="Raw Beef Shoulder"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_beef_chuck.png" width="64" height="64" alt="Roast Beef Shoulder" title="Roast Beef Shoulder"></td></tr></table></td></tr></table>
 
 #### Flatbread
 
@@ -270,6 +378,30 @@
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/flour.png" width="64" height="64" alt="Flour" title="Flour"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sorghum_flatbread.png" width="64" height="64" alt="Flatbread" title="Flatbread"></td></tr></table></td></tr></table>
 
+#### Roast Pork Belly
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pork_belly.png" width="64" height="64" alt="Raw Pork Belly" title="Raw Pork Belly"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pork_belly.png" width="64" height="64" alt="Roast Pork Belly" title="Roast Pork Belly"></td></tr></table></td></tr></table>
+
+#### Roast Pork Belly
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pork_belly.png" width="64" height="64" alt="Raw Pork Belly" title="Raw Pork Belly"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pork_belly.png" width="64" height="64" alt="Roast Pork Belly" title="Roast Pork Belly"></td></tr></table></td></tr></table>
+
+#### Roast Pork Belly
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pork_belly.png" width="64" height="64" alt="Raw Pork Belly" title="Raw Pork Belly"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pork_belly.png" width="64" height="64" alt="Roast Pork Belly" title="Roast Pork Belly"></td></tr></table></td></tr></table>
+
+#### Roast Duck
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_duck.png" width="64" height="64" alt="Raw Duck" title="Raw Duck"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_duck.png" width="64" height="64" alt="Roast Duck" title="Roast Duck"></td></tr></table></td></tr></table>
+
+#### Roast Duck
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_duck.png" width="64" height="64" alt="Raw Duck" title="Raw Duck"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_duck.png" width="64" height="64" alt="Roast Duck" title="Roast Duck"></td></tr></table></td></tr></table>
+
+#### Roast Duck
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_duck.png" width="64" height="64" alt="Raw Duck" title="Raw Duck"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_duck.png" width="64" height="64" alt="Roast Duck" title="Roast Duck"></td></tr></table></td></tr></table>
+
 #### Pepitas
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><sub>Pumpkin Seeds</sub></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pepitas.png" width="64" height="64" alt="Pepitas" title="Pepitas"></td></tr></table></td></tr></table>
@@ -281,6 +413,66 @@
 #### Pepitas
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><sub>Pumpkin Seeds</sub></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pepitas.png" width="64" height="64" alt="Pepitas" title="Pepitas"></td></tr></table></td></tr></table>
+
+#### Roast Pigeon
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_pigeon.png" width="64" height="64" alt="Raw Pigeon" title="Raw Pigeon"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pigeon.png" width="64" height="64" alt="Roast Pigeon" title="Roast Pigeon"></td></tr></table></td></tr></table>
+
+#### Roast Pigeon
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_pigeon.png" width="64" height="64" alt="Raw Pigeon" title="Raw Pigeon"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pigeon.png" width="64" height="64" alt="Roast Pigeon" title="Roast Pigeon"></td></tr></table></td></tr></table>
+
+#### Roast Pigeon
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_pigeon.png" width="64" height="64" alt="Raw Pigeon" title="Raw Pigeon"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pigeon.png" width="64" height="64" alt="Roast Pigeon" title="Roast Pigeon"></td></tr></table></td></tr></table>
+
+#### Roast Goat Leg
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/goat_leg.png" width="64" height="64" alt="Raw Goat Leg" title="Raw Goat Leg"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_goat_leg.png" width="64" height="64" alt="Roast Goat Leg" title="Roast Goat Leg"></td></tr></table></td></tr></table>
+
+#### Roast Goat Leg
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/goat_leg.png" width="64" height="64" alt="Raw Goat Leg" title="Raw Goat Leg"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_goat_leg.png" width="64" height="64" alt="Roast Goat Leg" title="Roast Goat Leg"></td></tr></table></td></tr></table>
+
+#### Roast Goat Leg
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/goat_leg.png" width="64" height="64" alt="Raw Goat Leg" title="Raw Goat Leg"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_goat_leg.png" width="64" height="64" alt="Roast Goat Leg" title="Roast Goat Leg"></td></tr></table></td></tr></table>
+
+#### Roast Pork Leg
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pork_leg.png" width="64" height="64" alt="Raw Pork Leg" title="Raw Pork Leg"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pork_leg.png" width="64" height="64" alt="Roast Pork Leg" title="Roast Pork Leg"></td></tr></table></td></tr></table>
+
+#### Roast Pork Leg
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pork_leg.png" width="64" height="64" alt="Raw Pork Leg" title="Raw Pork Leg"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pork_leg.png" width="64" height="64" alt="Roast Pork Leg" title="Roast Pork Leg"></td></tr></table></td></tr></table>
+
+#### Roast Pork Leg
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/pork_leg.png" width="64" height="64" alt="Raw Pork Leg" title="Raw Pork Leg"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_pork_leg.png" width="64" height="64" alt="Roast Pork Leg" title="Roast Pork Leg"></td></tr></table></td></tr></table>
+
+#### Roast Leg of Mutton
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mutton_leg.png" width="64" height="64" alt="Raw Leg of Mutton" title="Raw Leg of Mutton"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_mutton_leg.png" width="64" height="64" alt="Roast Leg of Mutton" title="Roast Leg of Mutton"></td></tr></table></td></tr></table>
+
+#### Roast Leg of Mutton
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mutton_leg.png" width="64" height="64" alt="Raw Leg of Mutton" title="Raw Leg of Mutton"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_mutton_leg.png" width="64" height="64" alt="Roast Leg of Mutton" title="Roast Leg of Mutton"></td></tr></table></td></tr></table>
+
+#### Roast Leg of Mutton
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mutton_leg.png" width="64" height="64" alt="Raw Leg of Mutton" title="Raw Leg of Mutton"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_mutton_leg.png" width="64" height="64" alt="Roast Leg of Mutton" title="Roast Leg of Mutton"></td></tr></table></td></tr></table>
+
+#### Roast Beef Leg
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/beef_round.png" width="64" height="64" alt="Raw Beef Leg" title="Raw Beef Leg"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_beef_round.png" width="64" height="64" alt="Roast Beef Leg" title="Roast Beef Leg"></td></tr></table></td></tr></table>
+
+#### Roast Beef Leg
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/beef_round.png" width="64" height="64" alt="Raw Beef Leg" title="Raw Beef Leg"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_beef_round.png" width="64" height="64" alt="Roast Beef Leg" title="Roast Beef Leg"></td></tr></table></td></tr></table>
+
+#### Roast Beef Leg
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/beef_round.png" width="64" height="64" alt="Raw Beef Leg" title="Raw Beef Leg"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_beef_round.png" width="64" height="64" alt="Roast Beef Leg" title="Roast Beef Leg"></td></tr></table></td></tr></table>
 
 #### Smoked Chicken
 
@@ -321,3 +513,15 @@
 #### Green Dye
 
 <table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_log.png" width="64" height="64" alt="Prickly Pear Log" title="Prickly Pear Log"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><sub>Green Dye</sub></td></tr></table></td></tr></table>
+
+#### Roast Opossum
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_opossum.png" width="64" height="64" alt="Raw Opossum" title="Raw Opossum"></td></tr></table></td><td align="center" width="150">→<br><sub>Furnace, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_opossum.png" width="64" height="64" alt="Roast Opossum" title="Roast Opossum"></td></tr></table></td></tr></table>
+
+#### Roast Opossum
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_opossum.png" width="64" height="64" alt="Raw Opossum" title="Raw Opossum"></td></tr></table></td><td align="center" width="150">→<br><sub>Campfire, 30 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_opossum.png" width="64" height="64" alt="Roast Opossum" title="Roast Opossum"></td></tr></table></td></tr></table>
+
+#### Roast Opossum
+
+<table><tr><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/raw_opossum.png" width="64" height="64" alt="Raw Opossum" title="Raw Opossum"></td></tr></table></td><td align="center" width="150">→<br><sub>Smoker, 10 s</sub></td><td><table><tr><td align="center" width="72" height="72"><img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cooked_opossum.png" width="64" height="64" alt="Roast Opossum" title="Roast Opossum"></td></tr></table></td></tr></table>

@@ -40,7 +40,7 @@ Cuatro ruiseñores, uno por región del mundo donde viven: el ruiseñor común e
 
 ## Las especies
 
-4 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+4 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -106,4 +106,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Ruiseñor muere
 - Pichón de ruiseñor pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightingale_spawn_egg.png" width="32" height="32" alt="Huevo generador de ruiseñor" title="Huevo generador de ruiseñor"> Huevo generador de ruiseñor (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightingale_nightingale_spawn_egg.png" width="32" height="32" alt="Huevo generador de ruiseñor común" title="Huevo generador de ruiseñor común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightingale_thrush_nightingale_spawn_egg.png" width="32" height="32" alt="Huevo generador de ruiseñor ruso" title="Huevo generador de ruiseñor ruso"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightingale_bluethroat_spawn_egg.png" width="32" height="32" alt="Huevo generador de pechiazul" title="Huevo generador de pechiazul"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightingale_reed_warbler_spawn_egg.png" width="32" height="32" alt="Huevo generador de carricero australiano" title="Huevo generador de carricero australiano"> (pestaña «Mycorrhiza: Animales» del creativo).

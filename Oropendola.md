@@ -18,7 +18,7 @@ Dos oropéndolas de las selvas de América con una sola forma (cola larga amaril
 
 ## Las especies
 
-2 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+2 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -54,4 +54,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Oropéndola muere
 - Pichón de oropéndola pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/oropendola_spawn_egg.png" width="32" height="32" alt="Huevo generador de oropéndola" title="Huevo generador de oropéndola"> Huevo generador de oropéndola (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/oropendola_montezuma_spawn_egg.png" width="32" height="32" alt="Huevo generador de oropéndola de Moctezuma" title="Huevo generador de oropéndola de Moctezuma"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/oropendola_crested_spawn_egg.png" width="32" height="32" alt="Huevo generador de oropéndola crestada" title="Huevo generador de oropéndola crestada"> (pestaña «Mycorrhiza: Animales» del creativo).

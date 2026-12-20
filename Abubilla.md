@@ -18,7 +18,7 @@ Dos aves de una sola forma (cuerpo canela casi horizontal, alas y cola a rayas d
 
 ## Las especies
 
-2 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+2 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -57,4 +57,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Abubilla muere
 - Pichón de abubilla pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hoopoe_spawn_egg.png" width="32" height="32" alt="Huevo generador de abubilla" title="Huevo generador de abubilla"> Huevo generador de abubilla (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hoopoe_eurasian_spawn_egg.png" width="32" height="32" alt="Huevo generador de abubilla común" title="Huevo generador de abubilla común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/hoopoe_african_spawn_egg.png" width="32" height="32" alt="Huevo generador de abubilla africana" title="Huevo generador de abubilla africana"> (pestaña «Mycorrhiza: Animales» del creativo).

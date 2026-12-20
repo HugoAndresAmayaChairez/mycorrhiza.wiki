@@ -4,7 +4,7 @@
 
 ## Las especies
 
-5 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+5 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 |  | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -62,4 +62,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Lagartija muere
 - Cría de lagartija chilla
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/lizard_spawn_egg.png" width="32" height="32" alt="Huevo generador de lagartija" title="Huevo generador de lagartija"> Huevo generador de lagartija (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/lizard_wall_spawn_egg.png" width="32" height="32" alt="Huevo generador de lagartija roquera" title="Huevo generador de lagartija roquera"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/lizard_spiny_spawn_egg.png" width="32" height="32" alt="Huevo generador de lagartija espinosa del desierto" title="Huevo generador de lagartija espinosa del desierto"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/lizard_agama_spawn_egg.png" width="32" height="32" alt="Huevo generador de agama arcoíris" title="Huevo generador de agama arcoíris"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/lizard_grass_spawn_egg.png" width="32" height="32" alt="Huevo generador de lagartija de hierba japonesa" title="Huevo generador de lagartija de hierba japonesa"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/lizard_bearded_spawn_egg.png" width="32" height="32" alt="Huevo generador de dragón barbudo" title="Huevo generador de dragón barbudo"> (pestaña «Mycorrhiza: Animales» del creativo).

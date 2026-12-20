@@ -16,35 +16,40 @@ The kitchen has blocks of its own: the clay pot, the mortar, and vanilla's smoke
 |  | Item |
 |---|---|
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/northern_wild_rice.png" width="32" height="32" alt=""> | Northern Wild Rice |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/ink_cap.png" width="32" height="32" alt=""> | Shaggy Mane |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/watercress.png" width="32" height="32" alt=""> | Watercress |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/puffball.png" width="32" height="32" alt=""> | Puffball |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mushroom_broth.png" width="32" height="32" alt=""> | Mushroom Broth |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/horsetail.png" width="32" height="32" alt=""> | Horsetail |
-| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/ink_cap.png" width="32" height="32" alt=""> | Shaggy Mane |
 |  | Wooden Birch Sap Bucket |
 |  | Wooden Palm Sap Bucket |
 |  | Birch Sap Bucket |
 |  | Palm Sap Bucket |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cave_maidenhair.png" width="32" height="32" alt=""> | Maidenhair Fern |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/wall_spleenwort.png" width="32" height="32" alt=""> | Maidenhair Spleenwort |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/eucalyptus_capsule.png" width="32" height="32" alt=""> | Eucalyptus Capsule |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/doradilla.png" width="32" height="32" alt=""> | Resurrection Plant |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/chanterelle.png" width="32" height="32" alt=""> | Chanterelle |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/water_spinach.png" width="32" height="32" alt=""> | Water Spinach |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/glowcap.png" width="32" height="32" alt=""> | Glowcap |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/porridge.png" width="32" height="32" alt=""> | Porridge |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/flour.png" width="32" height="32" alt=""> | Flour |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/tongue_fern.png" width="32" height="32" alt=""> | Tongue Fern |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/indigo_milk_cap.png" width="32" height="32" alt=""> | Indigo Milk Cap |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cave_mushroom.png" width="32" height="32" alt=""> | Cave Mushroom |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/honey_fungus.png" width="32" height="32" alt=""> | Honey Fungus |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/birch_syrup.png" width="32" height="32" alt=""> | Birch Syrup |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/bull_kelp.png" width="32" height="32" alt=""> | Bull Kelp |
-| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/indigo_milk_cap.png" width="32" height="32" alt=""> | Indigo Milk Cap |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/lavender.png" width="32" height="32" alt=""> | Lavender |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sea_lettuce.png" width="32" height="32" alt=""> | Sea Lettuce |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/snow_lotus.png" width="32" height="32" alt=""> | Snow Lotus |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/palm_honey.png" width="32" height="32" alt=""> | Palm Honey |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/morel.png" width="32" height="32" alt=""> | Morel |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/wall_pennywort.png" width="32" height="32" alt=""> | Wall Pennywort |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/ivy_leaved_toadflax.png" width="32" height="32" alt=""> | Ivy-leaved Toadflax |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/porcini.png" width="32" height="32" alt=""> | Porcini |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/polypody.png" width="32" height="32" alt=""> | Polypody |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/quinoa.png" width="32" height="32" alt=""> | Quinoa |
-| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/chanterelle.png" width="32" height="32" alt=""> | Chanterelle |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/glasswort.png" width="32" height="32" alt=""> | Glasswort |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sargassum.png" width="32" height="32" alt=""> | Sargassum |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/elder.png" width="32" height="32" alt=""> | Elder |

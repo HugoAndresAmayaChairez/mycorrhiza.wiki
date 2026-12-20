@@ -29,7 +29,7 @@ Cinco tlacuaches, solo en América: el tlacuache norteño en las llanuras y el p
 
 ## Las especies
 
-5 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+5 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 |  | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -98,4 +98,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Tlacuache muere
 - Cría de tlacuache estornuda
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/opossum_spawn_egg.png" width="32" height="32" alt="Huevo generador de tlacuache" title="Huevo generador de tlacuache"> Huevo generador de tlacuache (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/opossum_virginia_spawn_egg.png" width="32" height="32" alt="Huevo generador de tlacuache norteño" title="Huevo generador de tlacuache norteño"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/opossum_common_spawn_egg.png" width="32" height="32" alt="Huevo generador de tlacuache común" title="Huevo generador de tlacuache común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/opossum_white_eared_spawn_egg.png" width="32" height="32" alt="Huevo generador de comadreja overa" title="Huevo generador de comadreja overa"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/opossum_mouse_spawn_egg.png" width="32" height="32" alt="Huevo generador de tlacuachín" title="Huevo generador de tlacuachín"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/opossum_monito_spawn_egg.png" width="32" height="32" alt="Huevo generador de monito del monte" title="Huevo generador de monito del monte"> (pestaña «Mycorrhiza: Animales» del creativo).

@@ -26,7 +26,7 @@ Ocho búhos y lechuzas, uno por región donde los hay: la lechuza de campanario 
 
 ## Las especies
 
-8 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+8 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -41,7 +41,7 @@ Ocho búhos y lechuzas, uno por región donde los hay: la lechuza de campanario 
 
 ### Lechuza de campanario
 
-- **De dónde es:** Casi todo el mundo templado y cálido (América, Europa, África, sur de Asia, Australia): campos abiertos, pueblos, graneros y campanarios
+- **De dónde es:** Europa, Asia occidental y África: campos abiertos, pueblos, graneros y campanarios
 - **Cómo se ve:** cara blanca en forma de corazón con ojos negros, lomo y alas dorado canela con gris perla y puntitos, pecho y panza blancos, patas largas emplumadas de blanco
 - **Llamada:** un siseo como de ronquido y chasquidos del pico
 - **Voz:** no ulula: un chillido largo, ronco y sibilante, «shrrííí», de uno a dos segundos, al volar sobre los campos
@@ -136,4 +136,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Búho muere
 - Búho pequeño pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/owl_spawn_egg.png" width="32" height="32" alt="Huevo generador de búho" title="Huevo generador de búho"> Huevo generador de búho (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/owl_barn_owl_spawn_egg.png" width="32" height="32" alt="Huevo generador de lechuza de campanario" title="Huevo generador de lechuza de campanario"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/owl_great_horned_spawn_egg.png" width="32" height="32" alt="Huevo generador de búho cornudo" title="Huevo generador de búho cornudo"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/owl_tawny_spawn_egg.png" width="32" height="32" alt="Huevo generador de cárabo común" title="Huevo generador de cárabo común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/owl_eagle_owl_spawn_egg.png" width="32" height="32" alt="Huevo generador de búho real" title="Huevo generador de búho real"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/owl_spotted_owlet_spawn_egg.png" width="32" height="32" alt="Huevo generador de mochuelo de Brahma" title="Huevo generador de mochuelo de Brahma"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/owl_pels_fishing_spawn_egg.png" width="32" height="32" alt="Huevo generador de búho pescador de Pel" title="Huevo generador de búho pescador de Pel"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/owl_boobook_spawn_egg.png" width="32" height="32" alt="Huevo generador de nínox boobook" title="Huevo generador de nínox boobook"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/owl_burrowing_spawn_egg.png" width="32" height="32" alt="Huevo generador de lechucita vizcachera" title="Huevo generador de lechucita vizcachera"> (pestaña «Mycorrhiza: Animales» del creativo).

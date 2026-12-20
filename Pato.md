@@ -28,7 +28,7 @@ Cuatro patos con una sola forma (cuerpo de barca, cuello y pico plano): el ánad
 
 ## Las especies
 
-4 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+4 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -95,4 +95,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Pato se lastima
 - Pato muere
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/duck_spawn_egg.png" width="32" height="32" alt="Huevo generador de pato" title="Huevo generador de pato"> Huevo generador de pato (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/duck_mallard_spawn_egg.png" width="32" height="32" alt="Huevo generador de ánade real" title="Huevo generador de ánade real"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/duck_mandarin_spawn_egg.png" width="32" height="32" alt="Huevo generador de pato mandarín" title="Huevo generador de pato mandarín"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/duck_fulvous_spawn_egg.png" width="32" height="32" alt="Huevo generador de suirirí bicolor" title="Huevo generador de suirirí bicolor"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/duck_pacific_black_spawn_egg.png" width="32" height="32" alt="Huevo generador de pato negro del Pacífico" title="Huevo generador de pato negro del Pacífico"> (pestaña «Mycorrhiza: Animales» del creativo).

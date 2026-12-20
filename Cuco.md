@@ -20,7 +20,7 @@ Dos cucos con una sola forma (flaco, la mitad cola, posado echado hacia adelante
 
 ## Las especies
 
-2 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+2 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -59,4 +59,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Cuco muere
 - Pichón de cuco pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cuckoo_spawn_egg.png" width="32" height="32" alt="Huevo generador de cuco" title="Huevo generador de cuco"> Huevo generador de cuco (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cuckoo_common_spawn_egg.png" width="32" height="32" alt="Huevo generador de cuco común" title="Huevo generador de cuco común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cuckoo_koel_spawn_egg.png" width="32" height="32" alt="Huevo generador de koel" title="Huevo generador de koel"> (pestaña «Mycorrhiza: Animales» del creativo).

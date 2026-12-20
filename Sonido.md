@@ -73,8 +73,6 @@ El grillo que canta y la chicharra que chasquea ya no tapan a los demás: de cad
 <details><summary>Los números (para los curiosos)</summary>
 
 - Cuántos de cada uno de los dos se oyen claros a la vez. — **2**
-- A menos de cuántos bloques uno de los dos puede oírse claro; más lejos va al fondo. — **12.0**
-- Qué tan fuerte es el fondo de los dos frente al de los demás insectos (0.35: 9 dB menos). — **0.35**
 - Cuánto más rápido se apagan con la distancia (0.5: 3 dB más cada vez que se dobla). — **0.5**
 - Cuántas veces por minuto empieza a aullar una manada en lo más alto de la noche. — **0.5**
 - Qué tan seguido contesta otra manada que lo oye. — **0.6**
@@ -94,8 +92,6 @@ Todos los cantos y zumbidos de los insectos suenan ahora a un mismo volumen medi
 
 <details><summary>Los números (para los curiosos)</summary>
 
-- Cuántas chicharras de una especie cantan a la vez cerca de ti (2). — **2**
-- Cuántos manchones del fondo lejano puede tener una especie (3): el fondo es de muchas especies, no de una multitud. — **3**
 - Hasta dónde se oye el agua que corre de vainilla (8 bloques; vainilla 16) mientras el arroyo del mod está apagado. — **8.0**
 
 </details>
@@ -164,7 +160,7 @@ Cada cría de verdad tiene su voz, y sólo una cría que está ahí la hace. Las
 
 ## Los subtítulos del mundo
 
-El mod tiene 1381 sonidos. Estos son los subtítulos de lo que suena fuera de los animales (los de cada animal están en su página).
+El mod tiene 1385 sonidos. Estos son los subtítulos de lo que suena fuera de los animales (los de cada animal están en su página).
 
 | Grupo | Subtítulos |
 |---|---|

@@ -70,30 +70,35 @@ La palmera lleva racimos de cocos colgados del tronco, bajo las pencas, uno en c
 
 ## El nopal: penca por penca
 
-El nopal ya no es un árbol del mod: cada penca es un bloque y cada penca nueva brota del borde de otra; después nada se mueve. La Penca de nopal se planta en tierra o arena: queda de canto, un poco enterrada, mirando hacia ti, y es la primera penca. En la temporada de crecer y con luz, una penca madura y verde, con 1 tic de cada 12 (más seguido en tierra arenosa, pedregosa o gruesa; menos en turba, lodo, arcilla o musgo), saca una penca tierna (el nopalito): encima, derecha (6 de cada 10 mirando igual, las otras giradas un cuarto), o, si ella es derecha, de uno de los hombros de su borde, en su mismo plano, inclinada 45° hacia afuera. La tierna madura con 1 tic de cada 4. Cada penca termina con el centro de su borde de arriba en la línea media de su bloque (a 13 o a 21 píxeles), y las inclinadas salen del borde de la penca de junto: ninguna flota. A lo más 4 pencas en línea desde el suelo y 2 bloques a cada lado de la primera. Cuando brota una, las de su línea dos pisos o más abajo se hacen leñosas, y con la línea llena la primera se vuelve tronco. Las pencas maduras y verdes (no la primera) florecen y dan tunas en un bloquecito sobre su borde, por la tabla del rebrote, como los frutales: con la mano vacía se cosechan 1 o 2 tunas; el colibrí que visita las flores las vuelve tunas. Si rompes una penca, las que carga caen con ella. La penca en la mano se pega en el lugar libre más cercano del borde de otra (cercas vivas, sin los topes del crecimiento) y cruda se come (2 de hambre). Rota: tierna o madura viva, 1 penca (y 1 cochinilla si está afelpada); leñosa, 1 o 2 palos; tronco, 1 Tronco de nopal; muerta, de 0 a 2 palos. El mundo pone los suyos con la misma regla, de 2 a 4 pisos. Se quitaron el Segmento de nopal, el Nopalito y la semilla, y los bloques de árbol del nopal.
+El nopal ya no es un árbol del mod: cada penca es un bloque y cada penca nueva brota del borde de otra; después nada se mueve. La Penca de nopal se planta en tierra o arena: queda de canto, un poco enterrada, mirando hacia ti, y es la primera penca. En la temporada de crecer y con luz (de día y de noche, como los cultivos), una penca madura y verde, con 1 tic de cada 3 (más seguido en tierra arenosa, pedregosa o gruesa; menos en turba, lodo, arcilla o musgo; el doble con agua: lloviéndole, agua junto a su pie, tierra mojada o lodo, un pantano; tres cuartos en la seca, con el aire seco y sin agua), saca una penca tierna (el nopalito): encima, derecha (la mitad mirando igual, la otra mitad girada un cuarto), o, si ella es derecha, de uno de los hombros de su borde, en su mismo plano, o de una de sus caras, atravesada, inclinada 45° hacia afuera. En lugar de una penca nueva, una penca madura saca a veces sus pencas chicas: por cada paso (hasta 2) una yema verde claro en un hombro y una penca en cada cara junto a su borde de arriba. La tierna madura con 1 tic de cada 2. El pasto, los helechos, las flores y la nieve no le estorban (la penca nueva toma su lugar), ni sus propias flores y tunas (la penca nueva sale y las tunas caen). Cada penca termina con el centro de su borde de arriba en la línea media de su bloque (a 13 o a 21 píxeles), y las inclinadas salen del borde de la penca de junto: ninguna flota. A lo más 4 de alto y 1 bloque a cada lado de la primera: una mata de 3 por 3. Cuando brota una, las de su línea tres pisos o más abajo se hacen leñosas, y con 4 de alto la primera se vuelve tronco. Si lo cortas hasta dejar sólo madera, la penca leñosa o el tronco que ya no carga ninguna penca rebrota: saca un nopalito con las mismas reglas que una penca madura (luz, temporada, 1 tic de cada 3, agua y seca, 4 de alto y 3 por 3), y de ahí vuelve a crecer la mata; la que carga otra no hace nada, así que una mata entera crece igual que antes. El Tronco de nopal que pones al construir es otro bloque y nunca rebrota. Cada bloque crecido son dos pencas chicas redondas, una sobre otra, y con sus pencas chicas hasta 8. Cada bloque de penca se dibuja con uno de cuatro modelos, escogido por su lugar como el pasto (sin estados nuevos): la penca grande gira un poco sobre su propio eje (de 0 a 16°, sin mover su pie ni su borde de arriba), la tierna gira de 15 a 40° y se inclina, y cada penca chica (yemas y pencas de cara) gira sobre su pie de 20 a 50° y se inclina 5 a 15° más o menos: de lado y de frente las pencas apuntan para todos lados, no sólo a 0 y 90°. Además miran un poco hacia el cielo o hacia el suelo: cada penca chica se ladea sobre su propia línea de través de 0 a 18° (unas derechas), la penca grande dobla su mitad de arriba 3 o 4° sobre la muesca (su borde de arriba se mueve menos de un píxel) y la tierna se ladea de 6 a 18°. Crecido tiene unos 25 a 28 bloques de penca (unas 200 pencas chicas), 4 de alto y 3 de ancho por los dos lados: en arena, tierra o pasto, en verano, en unos 40 minutos; con agua en unos 20. Las pencas maduras y verdes (no la primera) florecen y dan tunas en un bloquecito sobre su borde, por la tabla del rebrote, como los frutales: con la mano vacía se cosechan 1 o 2 tunas; el colibrí que visita las flores las vuelve tunas. Si rompes una penca, las que carga caen con ella. La penca en la mano se pega en el lugar libre más cercano del borde o de las caras de otra (cercas vivas, sin los topes del crecimiento) y cruda se come (2 de hambre). Rota: tierna o madura viva, 1 penca (y 1 cochinilla si está afelpada); leñosa, 1 o 2 palos; tronco, 1 Tronco de nopal; muerta, de 0 a 2 palos. El mundo pone los suyos con la misma regla, de 3 a 4 pisos y llenos (unos 20 bloques de penca). Se quitaron el Segmento de nopal, el Nopalito y la semilla, y los bloques de árbol del nopal.
 
 **Qué puedes hacer:**
 
-- **penca de nopal**: en tierra o arena la planta de canto; en una penca, la pega en el lugar libre más cercano de su borde; en el aire, se come
+- **penca de nopal**: en tierra o arena la planta de canto; en una penca, la pega en el lugar libre más cercano de su borde o de sus caras; en el aire, se come
 - **mano vacía**: en las tunas, cosecha 1 o 2; en una penca afelpada, raspa la cochinilla
 
-**Dónde la encuentras:** en el desierto sonorense y el monte espinoso, donde la gente del mundo pedía un nopal (de 2 a 4 pisos)
+**Dónde la encuentras:** en el desierto sonorense y el monte espinoso, donde la gente del mundo pedía un nopal (de 3 a 4 pisos)
 
 **Objetos:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_pad.png" width="32" height="32" alt="Penca de nopal" title="Penca de nopal"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nopal_log.png" width="32" height="32" alt="Tronco de nopal" title="Tronco de nopal"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/prickly_pear.png" width="32" height="32" alt="Tuna" title="Tuna">
 
 <details><summary>Los números (para los curiosos)</summary>
 
-- Cuántas pencas en línea desde el suelo, a lo más (la altura del nopal). — **4**
-- Cuántos bloques a cada lado de la primera penca puede llegar una penca. — **2**
-- Una de cada tantas veces que le toca, una penca madura y verde saca otra (por el ritmo de su suelo). — **12**
-- Una de cada tantas veces que le toca, la penca tierna madura. — **4**
-- La luz con la que crece. — **9**
-- De las pencas que salen encima, cuántas miran igual que la de abajo. — **0.6**
+- Cuántos pisos de alto puede tener, la primera penca incluida (la altura del nopal). — **4**
+- Cuántos bloques a cada lado de la primera penca puede llegar una penca. — **1**
+- Una de cada tantas veces que le toca, una penca madura y verde saca otra (por el ritmo de su suelo y de su agua). — **3**
+- Una de cada tantas veces que le toca, la penca tierna madura. — **2**
+- La luz con la que crece, leída como la leen los cultivos (sin la noche). — **9**
+- De las pencas que salen encima, cuántas miran igual que la de abajo. — **0.5**
 - Lo que llena la penca cruda. — **2**
 - Capas de nieve del invierno que lo matan al aire libre. — **2**
 - Cuánto se inclinan las pencas de lado (grados). — **45.0**
 - La etapa de la tabla del rebrote en flor. — **1**
 - La etapa de la tabla del rebrote con tunas. — **2**
+- Con tantos pisos de alto, la primera penca se vuelve tronco. — **4**
+- Las pencas de una línea tantos pisos o más abajo de la nueva se hacen leñosas (y ya no brotan mientras carguen otra). — **3**
+- Cuántas veces más rápido crece con agua (lloviéndole, agua junto a su pie, tierra mojada o lodo, un pantano). — **2.0**
+- Su ritmo en la seca: con el aire seco y sin agua. — **0.75**
+- A cuántos píxeles de la línea media de la penca de abajo sale el pie de una penca inclinada (de su hombro o de su cara). — **2.0**
 
 </details>
 

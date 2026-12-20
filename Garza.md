@@ -31,7 +31,7 @@ Cinco garzas de una sola forma (alta, patas largas y delgadas, el cuello de dos 
 
 ## Las especies
 
-5 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+5 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -93,4 +93,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Garza muere
 - Pichón de garza pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/heron_spawn_egg.png" width="32" height="32" alt="Huevo generador de garza" title="Huevo generador de garza"> Huevo generador de garza (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/heron_grey_spawn_egg.png" width="32" height="32" alt="Huevo generador de garza real" title="Huevo generador de garza real"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/heron_great_blue_spawn_egg.png" width="32" height="32" alt="Huevo generador de garza azulada" title="Huevo generador de garza azulada"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/heron_great_egret_spawn_egg.png" width="32" height="32" alt="Huevo generador de garza blanca" title="Huevo generador de garza blanca"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/heron_little_egret_spawn_egg.png" width="32" height="32" alt="Huevo generador de garceta común" title="Huevo generador de garceta común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/heron_cocoi_spawn_egg.png" width="32" height="32" alt="Huevo generador de garza mora" title="Huevo generador de garza mora"> (pestaña «Mycorrhiza: Animales» del creativo).

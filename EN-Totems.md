@@ -4,26 +4,26 @@
 
 Totems are vanilla **decorated pots** stacked one to three high, crowned by an **incense burner**. Each **pottery sherd** on a pot is a word: ours, painted at the **potter's table** with plant pigments, are conditions of the place and the weather; vanilla's are effects (the pot holds their offering) or modifiers. Each face **glows** when its condition is met, and the totem works when all of them glow: you see what is missing, with no text.
 
-**The incense burner.** Made at the potter's table from four clay balls; it comes out finished. Right-click with incense to load it (up to 16 of one herb); with an empty hand, while out, you take it back. Light it with flint and steel, a fire charge or the flint and stone (one strike in ten). Water puts it out (a bucket or a splash water potion); rain does not. Lit, it smokes, glows a little and crackles now and then.
+**The incense burner.** Made at the potter's table from four clay balls; it comes out finished. Right-click with incense to load it (up to 16 of one herb); with an empty hand, while out, you take it back. Light it with flint and steel, a fire charge or the flint and stone (one strike in ten). Water puts it out (a bucket or a splash water potion); rain does not. Lit, it smokes, glows a little (light 6; 10 while its totem works) and crackles now and then.
 
 ## Items on this page
 
 |  | Item |
 |---|---|
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/blue_poppy.png" width="32" height="32" alt=""> | Himalayan Blue Poppy |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/ink_cap.png" width="32" height="32" alt=""> | Shaggy Mane |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/acorn.png" width="32" height="32" alt=""> | Acorn |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/marsh_marigold.png" width="32" height="32" alt=""> | Marsh Marigold |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/cochineal.png" width="32" height="32" alt=""> | Cochineal |
-| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/ink_cap.png" width="32" height="32" alt=""> | Shaggy Mane |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/dried_juniper.png" width="32" height="32" alt=""> | Dried Juniper |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/brown_mushroom_spores.png" width="32" height="32" alt=""> | Brown Mushroom Spores |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/red_mushroom_spores.png" width="32" height="32" alt=""> | Red Mushroom Spores |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/water_pottery_sherd.png" width="32" height="32" alt=""> | Water Pottery Sherd |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/flower_pottery_sherd.png" width="32" height="32" alt=""> | Flower Pottery Sherd |
-| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/fire_pottery_sherd.png" width="32" height="32" alt=""> | Fire Pottery Sherd |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/ice_pottery_sherd.png" width="32" height="32" alt=""> | Ice Pottery Sherd |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/mushroom_pottery_sherd.png" width="32" height="32" alt=""> | Mushroom Pottery Sherd |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/rain_pottery_sherd.png" width="32" height="32" alt=""> | Rain Pottery Sherd |
+| <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/fire_pottery_sherd.png" width="32" height="32" alt=""> | Fire Pottery Sherd |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/sun_pottery_sherd.png" width="32" height="32" alt=""> | Sun Pottery Sherd |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/earth_pottery_sherd.png" width="32" height="32" alt=""> | Earth Pottery Sherd |
 | <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/dried_creosote.png" width="32" height="32" alt=""> | Dried Creosote Bush |
@@ -88,7 +88,7 @@ The face glows while the pot holds its effect's offering; one is eaten every 5 m
 | Friend Pottery Sherd | Friend Pottery Sherd | Querencia: animals breed and come home at dusk | a Hay Bale or Spanish Moss |
 | Heart Pottery Sherd | Heart Pottery Sherd | Regeneration | a Golden Carrot, a Glistering Watermelon Slice or a Ghast Tear |
 | Howl Pottery Sherd | Howl Pottery Sherd | Pack: wild wolves follow you and fight with you | Bones |
-| Sheaf Pottery Sherd | Sheaf Pottery Sherd | Crops grow faster | wheat or a grain (maize, sorghum, millet, quinoa, buckwheat, taro) |
+| Sheaf Pottery Sherd | Sheaf Pottery Sherd | Crops grow faster | wheat, a grain (maize, sorghum, millet, quinoa, buckwheat) or taro |
 | Flow Pottery Sherd | Flow Pottery Sherd | Slow Falling | Phantom Membrane or Feathers |
 | Guster Pottery Sherd | Guster Pottery Sherd | Jump Boost | a Rabbit's Foot or a Breeze Rod |
 | Scrape Pottery Sherd | Scrape Pottery Sherd | Resistance | an Armadillo Scute or a Turtle Scute, or an Iron Ingot |

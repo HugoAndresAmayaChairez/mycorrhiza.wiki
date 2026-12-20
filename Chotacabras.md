@@ -29,7 +29,7 @@ Siete chotacabras, uno por región del mundo, y su primo el podargo de Australia
 
 ## Las especies
 
-8 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+8 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -133,4 +133,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Chotacabras muere
 - Pollo de chotacabras pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightjar_spawn_egg.png" width="32" height="32" alt="Huevo generador de chotacabras" title="Huevo generador de chotacabras"> Huevo generador de chotacabras (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightjar_european_spawn_egg.png" width="32" height="32" alt="Huevo generador de chotacabras europeo" title="Huevo generador de chotacabras europeo"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightjar_whip_poor_will_spawn_egg.png" width="32" height="32" alt="Huevo generador de tapacaminos cuerporruín" title="Huevo generador de tapacaminos cuerporruín"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightjar_poorwill_spawn_egg.png" width="32" height="32" alt="Huevo generador de tapacaminos pachacua" title="Huevo generador de tapacaminos pachacua"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightjar_pauraque_spawn_egg.png" width="32" height="32" alt="Huevo generador de chotacabras pauraque" title="Huevo generador de chotacabras pauraque"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightjar_freckled_spawn_egg.png" width="32" height="32" alt="Huevo generador de chotacabras pecoso" title="Huevo generador de chotacabras pecoso"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightjar_indian_spawn_egg.png" width="32" height="32" alt="Huevo generador de chotacabras indio" title="Huevo generador de chotacabras indio"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightjar_grey_spawn_egg.png" width="32" height="32" alt="Huevo generador de chotacabras gris" title="Huevo generador de chotacabras gris"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/nightjar_tawny_frogmouth_spawn_egg.png" width="32" height="32" alt="Huevo generador de podargo australiano" title="Huevo generador de podargo australiano"> (pestaña «Mycorrhiza: Animales» del creativo).

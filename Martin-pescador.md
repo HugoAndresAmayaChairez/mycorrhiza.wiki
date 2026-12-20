@@ -29,7 +29,7 @@ Cinco martines pescadores de una sola forma (chico y rechoncho, la cabeza grande
 
 ## Las especies
 
-5 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+5 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 | Huevo | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -107,4 +107,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Martín pescador muere
 - Pichón de martín pescador pide
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/kingfisher_spawn_egg.png" width="32" height="32" alt="Huevo generador de martín pescador" title="Huevo generador de martín pescador"> Huevo generador de martín pescador (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/kingfisher_common_spawn_egg.png" width="32" height="32" alt="Huevo generador de martín pescador común" title="Huevo generador de martín pescador común"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/kingfisher_belted_spawn_egg.png" width="32" height="32" alt="Huevo generador de martín pescador norteño" title="Huevo generador de martín pescador norteño"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/kingfisher_green_spawn_egg.png" width="32" height="32" alt="Huevo generador de martín pescador verde" title="Huevo generador de martín pescador verde"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/kingfisher_pied_spawn_egg.png" width="32" height="32" alt="Huevo generador de martín pescador pío" title="Huevo generador de martín pescador pío"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/kingfisher_azure_spawn_egg.png" width="32" height="32" alt="Huevo generador de martín pescador azur" title="Huevo generador de martín pescador azur"> (pestaña «Mycorrhiza: Animales» del creativo).

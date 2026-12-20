@@ -4,7 +4,7 @@
 
 ## Las especies
 
-3 especies. En el juego, cada una sale en sus biomas; el huevo generador pone la del bioma donde lo usas.
+3 especies. En el juego, cada una sale en sus biomas, y cada una tiene su huevo generador en el creativo.
 
 |  | Especie | Nombre científico | Biomas |
 |---|---|---|---|
@@ -47,4 +47,4 @@ Los subtítulos que ves en el juego (Opciones → Música y sonidos → Mostrar 
 - Geco muere
 - Cría de geco chasquea
 
-**Huevo generador:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/gecko_spawn_egg.png" width="32" height="32" alt="Huevo generador de geco" title="Huevo generador de geco"> Huevo generador de geco (pestaña «Mycorrhiza: Animales» del creativo).
+**Huevos generadores:** <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/gecko_tokay_spawn_egg.png" width="32" height="32" alt="Huevo generador de geco tokay" title="Huevo generador de geco tokay"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/gecko_house_spawn_egg.png" width="32" height="32" alt="Huevo generador de geco casero" title="Huevo generador de geco casero"> <img src="https://raw.githubusercontent.com/HugoAndresAmayaChairez/mycorrhiza/main/wiki/images/items/gecko_moorish_spawn_egg.png" width="32" height="32" alt="Huevo generador de salamanquesa común" title="Huevo generador de salamanquesa común"> (pestaña «Mycorrhiza: Animales» del creativo).
